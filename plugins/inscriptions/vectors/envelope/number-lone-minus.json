@@ -1,0 +1,8 @@
+{
+  "name": "a minus sign without digits",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJuIjotfX0=",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

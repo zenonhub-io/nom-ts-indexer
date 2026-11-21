@@ -1,0 +1,8 @@
+{
+  "name": "U+0000 in a value",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsIm5hbWUiOiJhXHUwMDAwYiJ9",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_string"
+  }
+}

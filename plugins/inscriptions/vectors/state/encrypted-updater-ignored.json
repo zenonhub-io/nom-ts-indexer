@@ -1,0 +1,244 @@
+{
+  "name": "an updater on an encrypted inscribe is ignored and not read",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "18e0adb4d5137a082872eb7829d4ae7cd41af1c3d0fac282a4939424dddfa64d",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"secret\",\"name\":\"Secret\",\"type\":\"encrypted\",\"max\":\"5\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "58c44c3431259e43df0f35ec4d008d2fb7d4ff7dacb4518ab378b35b06132af2",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "d30638cdeb55bb751ed3c5dc281a260f4de9b09efd81639ff8bb1979d1c08e70",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH\",\"updater\":7}"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "bedbee52466cf8574504576c509377308e88d1fa3dcd4daaee59b92871007245",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH\",\"updater\":null}"
+        }
+      ]
+    },
+    {
+      "height": 14,
+      "blocks": [
+        {
+          "hash": "e877c7335c4f868aa64089e7edfad8b4712f3d9b3fc56bba19418655355c77c8",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg\"}"
+        }
+      ]
+    },
+    {
+      "height": 15,
+      "blocks": [
+        {
+          "hash": "925fb5ac5351d36cd552a8c0fa1ecc79ed1fb7fb6dccb2efbd4de60c9cade89e",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH\",\"updater\":\"not an address\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "18e0adb4d5137a082872eb7829d4ae7cd41af1c3d0fac282a4939424dddfa64d",
+        "status": "accepted"
+      },
+      {
+        "hash": "58c44c3431259e43df0f35ec4d008d2fb7d4ff7dacb4518ab378b35b06132af2",
+        "status": "accepted"
+      },
+      {
+        "hash": "d30638cdeb55bb751ed3c5dc281a260f4de9b09efd81639ff8bb1979d1c08e70",
+        "status": "accepted"
+      },
+      {
+        "hash": "bedbee52466cf8574504576c509377308e88d1fa3dcd4daaee59b92871007245",
+        "status": "accepted"
+      },
+      {
+        "hash": "e877c7335c4f868aa64089e7edfad8b4712f3d9b3fc56bba19418655355c77c8",
+        "status": "accepted"
+      },
+      {
+        "hash": "925fb5ac5351d36cd552a8c0fa1ecc79ed1fb7fb6dccb2efbd4de60c9cade89e",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "secret",
+        "name": "Secret",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "encrypted",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "max_supply": "5",
+        "minted": "5",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "18e0adb4d5137a082872eb7829d4ae7cd41af1c3d0fac282a4939424dddfa64d",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [
+      {
+        "inscription_id": "secret-1",
+        "collection": "secret",
+        "number": "1",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "11",
+        "inscribe_block_hash": "58c44c3431259e43df0f35ec4d008d2fb7d4ff7dacb4518ab378b35b06132af2",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "inscription_id": "secret-2",
+        "collection": "secret",
+        "number": "2",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "12",
+        "inscribe_block_hash": "d30638cdeb55bb751ed3c5dc281a260f4de9b09efd81639ff8bb1979d1c08e70",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "inscription_id": "secret-3",
+        "collection": "secret",
+        "number": "3",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "13",
+        "inscribe_block_hash": "bedbee52466cf8574504576c509377308e88d1fa3dcd4daaee59b92871007245",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "inscription_id": "secret-4",
+        "collection": "secret",
+        "number": "4",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "14",
+        "inscribe_block_hash": "e877c7335c4f868aa64089e7edfad8b4712f3d9b3fc56bba19418655355c77c8",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "inscription_id": "secret-5",
+        "collection": "secret",
+        "number": "5",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "15",
+        "inscribe_block_hash": "925fb5ac5351d36cd552a8c0fa1ecc79ed1fb7fb6dccb2efbd4de60c9cade89e",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "holdings": []
+  }
+}

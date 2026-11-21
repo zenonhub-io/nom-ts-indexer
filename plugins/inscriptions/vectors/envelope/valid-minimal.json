@@ -1,0 +1,7 @@
+{
+  "name": "minimal envelope",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiJ9",
+  "expect": {
+    "envelope": true
+  }
+}

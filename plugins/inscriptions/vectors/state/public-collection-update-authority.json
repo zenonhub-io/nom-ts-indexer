@@ -1,0 +1,85 @@
+{
+  "name": "only the updater may update",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "694db2230803457673b62d0b7dfed662975c1b67b302b5e4e7c6810152140842",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "e847930aea465fcc3e46881c468ec17ec58312bef0a8f9c4ba80a4b79d249dde",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"description\":\"x\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "694db2230803457673b62d0b7dfed662975c1b67b302b5e4e7c6810152140842",
+        "status": "accepted"
+      },
+      {
+        "hash": "e847930aea465fcc3e46881c468ec17ec58312bef0a8f9c4ba80a4b79d249dde",
+        "status": "rejected",
+        "reason": "wrong_updater"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zenats",
+        "name": "ZeNats",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "public",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "max_supply": "100",
+        "minted": "0",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "694db2230803457673b62d0b7dfed662975c1b67b302b5e4e7c6810152140842",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [],
+    "holdings": []
+  }
+}

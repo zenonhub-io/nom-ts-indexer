@@ -1,0 +1,86 @@
+{
+  "name": "an absent key leaves the stored value",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "84f050e59d905e8ff990beb0dc767c4773684b2bcbb1faeadacd21eee42d97c6",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"description\":\"d\",\"image\":\"ipfs://Qm1\",\"ext\":{\"a\":1}}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "7028ee9fb3a108c205205a4cf28c1f62e849e05f60d8815f9fe56b8f0fb45a03",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"ZENATS\",\"url\":\"https://b.io\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "84f050e59d905e8ff990beb0dc767c4773684b2bcbb1faeadacd21eee42d97c6",
+        "status": "accepted"
+      },
+      {
+        "hash": "7028ee9fb3a108c205205a4cf28c1f62e849e05f60d8815f9fe56b8f0fb45a03",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zenats",
+        "name": "ZeNats",
+        "description": "d",
+        "image": "ipfs://Qm1",
+        "url": "https://b.io",
+        "type": "public",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "max_supply": "100",
+        "minted": "0",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": {
+          "a": 1
+        },
+        "deploy_height": "10",
+        "deploy_block_hash": "84f050e59d905e8ff990beb0dc767c4773684b2bcbb1faeadacd21eee42d97c6",
+        "updated_height": "11",
+        "updated_block_hash": "7028ee9fb3a108c205205a4cf28c1f62e849e05f60d8815f9fe56b8f0fb45a03"
+      }
+    ],
+    "inscriptions": [],
+    "holdings": []
+  }
+}

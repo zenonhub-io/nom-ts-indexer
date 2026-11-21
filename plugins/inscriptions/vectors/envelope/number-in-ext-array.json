@@ -1,0 +1,8 @@
+{
+  "name": "a float inside an array in ext",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJhIjpbMSwyLjVdfX0=",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_number"
+  }
+}

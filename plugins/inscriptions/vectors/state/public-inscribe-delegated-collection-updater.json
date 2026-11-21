@@ -1,0 +1,121 @@
+{
+  "name": "the collection updater, not the creator, may inscribe",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "5acff843f827098b0fe8769a79695f2c8e38f174dfd23a462df922562ba2949b",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "6a39432310595deed7020b128e45765e1ac7193ce30c01abd322a23333573aaa",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zenats\",\"name\":\"ZeNats #1\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "17951404929325d7436a5461b89f4d8ce511a23d695c394cc10150f43854b3b6",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zenats\",\"name\":\"ZeNats #1\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "5acff843f827098b0fe8769a79695f2c8e38f174dfd23a462df922562ba2949b",
+        "status": "accepted"
+      },
+      {
+        "hash": "6a39432310595deed7020b128e45765e1ac7193ce30c01abd322a23333573aaa",
+        "status": "rejected",
+        "reason": "wrong_updater"
+      },
+      {
+        "hash": "17951404929325d7436a5461b89f4d8ce511a23d695c394cc10150f43854b3b6",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zenats",
+        "name": "ZeNats",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "public",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "max_supply": "100",
+        "minted": "1",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "5acff843f827098b0fe8769a79695f2c8e38f174dfd23a462df922562ba2949b",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [
+      {
+        "inscription_id": "zenats-1",
+        "collection": "zenats",
+        "number": "1",
+        "name": "ZeNats #1",
+        "image": null,
+        "enc": null,
+        "payload": null,
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "12",
+        "inscribe_block_hash": "17951404929325d7436a5461b89f4d8ce511a23d695c394cc10150f43854b3b6",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "holdings": []
+  }
+}

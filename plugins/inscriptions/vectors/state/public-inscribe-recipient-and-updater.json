@@ -1,0 +1,139 @@
+{
+  "name": "recipient sets the owner and updater is independent",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "c1fee2af97fac6258bc3c3f8f0298183a782caf665975997b838ff90f2a1c0ed",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "356614356cc947acb0fd189cca2e066d22784ceaf3d8666554c484d22cec3f71",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zenats\",\"name\":\"ZeNats #1\",\"recipient\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "40971cea62ddad0b0cec74df188160ce1ba62ab62c9ca7259b577a444c3c4cab",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zenats\",\"name\":\"two\",\"recipient\":\"Z1QQQQQQQQQQQQQQQQQQQQQQQQQQQQQMMZGHPYG9\",\"frozen\":true}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "c1fee2af97fac6258bc3c3f8f0298183a782caf665975997b838ff90f2a1c0ed",
+        "status": "accepted"
+      },
+      {
+        "hash": "356614356cc947acb0fd189cca2e066d22784ceaf3d8666554c484d22cec3f71",
+        "status": "accepted"
+      },
+      {
+        "hash": "40971cea62ddad0b0cec74df188160ce1ba62ab62c9ca7259b577a444c3c4cab",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zenats",
+        "name": "ZeNats",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "public",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "max_supply": "100",
+        "minted": "2",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "c1fee2af97fac6258bc3c3f8f0298183a782caf665975997b838ff90f2a1c0ed",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [
+      {
+        "inscription_id": "zenats-1",
+        "collection": "zenats",
+        "number": "1",
+        "name": "ZeNats #1",
+        "image": null,
+        "enc": null,
+        "payload": null,
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "11",
+        "inscribe_block_hash": "356614356cc947acb0fd189cca2e066d22784ceaf3d8666554c484d22cec3f71",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "inscription_id": "zenats-2",
+        "collection": "zenats",
+        "number": "2",
+        "name": "two",
+        "image": null,
+        "enc": null,
+        "payload": null,
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "version": "0",
+        "frozen": true,
+        "ext": null,
+        "inscribe_height": "12",
+        "inscribe_block_hash": "40971cea62ddad0b0cec74df188160ce1ba62ab62c9ca7259b577a444c3c4cab",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "holdings": []
+  }
+}

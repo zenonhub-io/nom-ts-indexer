@@ -1,0 +1,150 @@
+{
+  "name": "data that names the protocol but breaks strict JSON is recorded as rejected",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "29ab71851baf82c91b4efcaa87f8942b58c58abc672c5db006122098179bea39",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"a\",\"slug\":\"b\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "4367fec21611fb7cf2cc78257ee0aacf30923cd746064b452862ff624fa5386e",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"max\":1.5}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "fe7ea1fd5b116f04412b16a9aeb128b8e47e7fdc025e744743d31d16a65fdc93",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\"} x"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "3eb6150869f77ed704dc444009d372a99c0a6d12f24767397ee43fb94d696648",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"name\":\"a\\u0000b\"}"
+        }
+      ]
+    },
+    {
+      "height": 14,
+      "blocks": [
+        {
+          "hash": "e61bdb88a3dc037cbd40e758ab714757e55a8fd4264b4126f4e73c6522e1ea68",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "[\"zrc-321\"]"
+        }
+      ]
+    },
+    {
+      "height": 15,
+      "blocks": [
+        {
+          "hash": "8a3e1a2fc557728167e99d7606c243c5ce9451a7d61453082043c2960c489199",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_base64": "eyJwIjoienJjLTMyMSIsIm5hbWUiOiL/In0="
+        }
+      ]
+    },
+    {
+      "height": 16,
+      "blocks": [
+        {
+          "hash": "75a9236246a6f061d1d72f04dd8d5c90b1f94330db0deb9c0ebfeba65657ef98",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\" bad"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "29ab71851baf82c91b4efcaa87f8942b58c58abc672c5db006122098179bea39",
+        "status": "rejected",
+        "reason": "duplicate_key"
+      },
+      {
+        "hash": "4367fec21611fb7cf2cc78257ee0aacf30923cd746064b452862ff624fa5386e",
+        "status": "rejected",
+        "reason": "invalid_json"
+      },
+      {
+        "hash": "fe7ea1fd5b116f04412b16a9aeb128b8e47e7fdc025e744743d31d16a65fdc93",
+        "status": "rejected",
+        "reason": "invalid_json"
+      },
+      {
+        "hash": "3eb6150869f77ed704dc444009d372a99c0a6d12f24767397ee43fb94d696648",
+        "status": "rejected",
+        "reason": "invalid_json"
+      },
+      {
+        "hash": "e61bdb88a3dc037cbd40e758ab714757e55a8fd4264b4126f4e73c6522e1ea68",
+        "status": "rejected",
+        "reason": "invalid_json"
+      },
+      {
+        "hash": "8a3e1a2fc557728167e99d7606c243c5ce9451a7d61453082043c2960c489199",
+        "status": "rejected",
+        "reason": "invalid_json"
+      },
+      {
+        "hash": "75a9236246a6f061d1d72f04dd8d5c90b1f94330db0deb9c0ebfeba65657ef98",
+        "status": "rejected",
+        "reason": "invalid_json"
+      }
+    ],
+    "collections": [],
+    "inscriptions": [],
+    "holdings": []
+  }
+}

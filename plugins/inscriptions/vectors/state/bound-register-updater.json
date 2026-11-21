@@ -1,0 +1,177 @@
+{
+  "name": "a bound create sets updater, who then inscribes",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "tokens": [
+    {
+      "token_standard": "zts13mrj35s576gkrq69mdxpcw",
+      "issue_hash": "a0102db3a2d83234c6f405373736217bba62d11bf9b423e66ae674a08f291b29",
+      "receive_hash": "311d916a4dfe3bfe2d06f5e7f3a87045edf154f8531b045b3803dee258edf047",
+      "supply_hash": "9eb61cec9d0d38ca80a9d86be6f8185eb98a1f0a708c54a365576e96cd72aa6a",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2
+    },
+    {
+      "token_standard": "zts1rk3qyfj2q5dsdf3s9uxkad",
+      "issue_hash": "6737419018748915af19b1be042d4303499bf413210079ec5764831fe1afeaab",
+      "receive_hash": "24138ed48199b8bbf7717a23165a83079497860f6387344d5d77f503e92d2150",
+      "supply_hash": "55bde90f2e6342990974675d7d90cf426fca408bc5a95b2f978aec26a86b1dc1",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "3bd9a234ca781ab93531d0d82eb93dd9fa35d273c9de293134b81388434b4faa",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"name\":\"Bound\",\"type\":\"bound\",\"token_standard\":\"zts13mrj35s576gkrq69mdxpcw\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "f76e12d44fe749655dc9ebc90d25f456169dd2aa3c80fa676c1b2f5f68b4d5ee",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"other\",\"name\":\"Bound\",\"type\":\"bound\",\"token_standard\":\"zts1rk3qyfj2q5dsdf3s9uxkad\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "de486d61b34405d7aae886d096568bd0eff3602be9371fee2e99f03e3fbf707a",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zbound\",\"name\":\"x\"}"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "27b92c1bc282c847f533d39e9e22f1c5f4f2957fc5b303d639eabec5236d3972",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zbound\",\"name\":\"One\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "3bd9a234ca781ab93531d0d82eb93dd9fa35d273c9de293134b81388434b4faa",
+        "status": "accepted"
+      },
+      {
+        "hash": "f76e12d44fe749655dc9ebc90d25f456169dd2aa3c80fa676c1b2f5f68b4d5ee",
+        "status": "rejected",
+        "reason": "inactive_address"
+      },
+      {
+        "hash": "de486d61b34405d7aae886d096568bd0eff3602be9371fee2e99f03e3fbf707a",
+        "status": "rejected",
+        "reason": "wrong_updater"
+      },
+      {
+        "hash": "27b92c1bc282c847f533d39e9e22f1c5f4f2957fc5b303d639eabec5236d3972",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zbound",
+        "name": "Bound",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "bound",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "max_supply": "2",
+        "minted": "1",
+        "token_standard": "zts13mrj35s576gkrq69mdxpcw",
+        "slot_count": "2",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "3bd9a234ca781ab93531d0d82eb93dd9fa35d273c9de293134b81388434b4faa",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [
+      {
+        "inscription_id": "zbound-1",
+        "collection": "zbound",
+        "number": "1",
+        "name": "One",
+        "image": null,
+        "enc": null,
+        "payload": null,
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "13",
+        "inscribe_block_hash": "27b92c1bc282c847f533d39e9e22f1c5f4f2957fc5b303d639eabec5236d3972",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "holdings": [
+      {
+        "collection": "zbound",
+        "slot_id": "1",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "9eb61cec9d0d38ca80a9d86be6f8185eb98a1f0a708c54a365576e96cd72aa6a"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "2",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "9eb61cec9d0d38ca80a9d86be6f8185eb98a1f0a708c54a365576e96cd72aa6a"
+      }
+    ]
+  }
+}

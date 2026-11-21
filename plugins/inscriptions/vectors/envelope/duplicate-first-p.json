@@ -1,0 +1,8 @@
+{
+  "name": "duplicate p key",
+  "data_base64": "eyJwIjoienJjLTMyMSIsInAiOiJ6cmMtMzIxIiwib3AiOiJjb2xsZWN0aW9uIn0=",
+  "expect": {
+    "envelope": false,
+    "class": "duplicate_key"
+  }
+}

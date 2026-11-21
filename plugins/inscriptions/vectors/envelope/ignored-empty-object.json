@@ -1,0 +1,8 @@
+{
+  "name": "empty object",
+  "data_base64": "e30=",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

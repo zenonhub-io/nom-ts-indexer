@@ -1,0 +1,8 @@
+{
+  "name": "leading plus",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJuIjorMX19",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

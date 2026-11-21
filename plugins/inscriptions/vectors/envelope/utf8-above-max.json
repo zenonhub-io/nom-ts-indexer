@@ -1,0 +1,8 @@
+{
+  "name": "a code point above U+10FFFF (F4 90 80 80)",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsIm5hbWUiOiL0kICAIn0=",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

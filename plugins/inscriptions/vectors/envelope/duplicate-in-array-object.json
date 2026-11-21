@@ -1,0 +1,8 @@
+{
+  "name": "duplicate key inside an object in an array",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJhIjpbeyJrIjoxLCJrIjoyfV19fQ==",
+  "expect": {
+    "envelope": false,
+    "class": "duplicate_key"
+  }
+}

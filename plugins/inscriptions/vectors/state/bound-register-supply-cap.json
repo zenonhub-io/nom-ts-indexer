@@ -1,0 +1,80 @@
+{
+  "name": "a token with exactly 10,000 units registers",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "tokens": [
+    {
+      "token_standard": "zts1svnv5mdlc9eszjcf7uq3nw",
+      "issue_hash": "13681a0f5d64593d1d289b51778e5e0f5e56df64f6ceee902ea6f2f23871373b",
+      "receive_hash": "3c1374c414e6d830b7137058d882a596c183fa50973b5ac32d8d6e475acd1753",
+      "supply_hash": "13d0ee786f7d41079df3cae41b9decfe29c4dab8fa22077dc32fd4716945d7be",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "10000",
+      "issued_at_height": 2
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "60f44f5d47f15fe657b338138f01716622624c30bc0f6f444887362844a957f7",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"name\":\"Bound\",\"type\":\"bound\",\"token_standard\":\"zts1svnv5mdlc9eszjcf7uq3nw\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "60f44f5d47f15fe657b338138f01716622624c30bc0f6f444887362844a957f7",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zbound",
+        "name": "Bound",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "bound",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "max_supply": "10000",
+        "minted": "0",
+        "token_standard": "zts1svnv5mdlc9eszjcf7uq3nw",
+        "slot_count": "10000",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "60f44f5d47f15fe657b338138f01716622624c30bc0f6f444887362844a957f7",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": []
+  }
+}

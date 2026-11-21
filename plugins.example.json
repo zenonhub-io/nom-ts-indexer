@@ -1,8 +1,8 @@
 {
   "plugins": [
     {
-      "package": "@zenon/example-plugin",
-      "enabled": false,
+      "package": "./plugins/inscriptions",
+      "enabled": true,
       "config": {}
     }
   ]

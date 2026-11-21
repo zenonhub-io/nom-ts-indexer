@@ -1,0 +1,8 @@
+{
+  "name": "a vertical tab before the object is not JSON whitespace",
+  "data_base64": "C3sicCI6InpyYy0zMjEiLCJvcCI6ImNvbGxlY3Rpb24ifQ==",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "an escaped surrogate pair is one code point",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsIm5hbWUiOiJcdWQ4M2RcdWRlMDAifQ==",
+  "expect": {
+    "envelope": true
+  }
+}

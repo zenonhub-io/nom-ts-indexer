@@ -1,0 +1,7 @@
+{
+  "name": "an escaped p key is decoded before comparison",
+  "data_base64": "eyJcdTAwNzAiOiJ6cmMtMzIxIiwib3AiOiJjb2xsZWN0aW9uIn0=",
+  "expect": {
+    "envelope": true
+  }
+}

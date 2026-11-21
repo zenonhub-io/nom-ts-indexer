@@ -1,0 +1,8 @@
+{
+  "name": "duplicate __proto__ keys",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJfX3Byb3RvX18iOjEsIl9fcHJvdG9fXyI6Mn19",
+  "expect": {
+    "envelope": false,
+    "class": "duplicate_key"
+  }
+}

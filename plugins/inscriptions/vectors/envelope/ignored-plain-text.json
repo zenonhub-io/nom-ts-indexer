@@ -1,0 +1,8 @@
+{
+  "name": "plain text",
+  "data_base64": "aGVsbG8=",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

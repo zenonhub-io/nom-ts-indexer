@@ -1,0 +1,279 @@
+{
+  "name": "bound updates keep token_standard immutable and ignore max",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "tokens": [
+    {
+      "token_standard": "zts1h0gl8elndqu8wft63kyqet",
+      "issue_hash": "4593e39cc8ed2d478e76381d3c04e019313a7756153be02adfaa090e7bff8c7c",
+      "receive_hash": "f75cbd741a332aa50699ce5a3f8e6c2dd15662896d78e2f0f9c8e87367783971",
+      "supply_hash": "06ff5a822396e0e918ad17a9e13b295d8e60d292f8f6a654765238136172f467",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "b435d705a79c6450c7018bb0f944bc0162fe711c17a09b7cbf67b79b30d2f5b3",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"name\":\"Bound\",\"type\":\"bound\",\"token_standard\":\"zts1h0gl8elndqu8wft63kyqet\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "d02b8fa65559a6615ad8d77c53a45c00511b203d1809cb07ecffb74827940e79",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"description\":\"d\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "4335c13f2ea74996ec6ceef56b1d0eae046dc64b9d03a4b5d1984592272d886c",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"token_standard\":\"ZTS1H0GL8ELNDQU8WFT63KYQET\"}"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "95d57fd20a560d1e5c9b4e02eb1fbe6f898de64d4ba529230f31ee9f31f7c28f",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"token_standard\":\"zts1qsrxxxxxxxxxxxxxmrhjll\"}"
+        }
+      ]
+    },
+    {
+      "height": 14,
+      "blocks": [
+        {
+          "hash": "6234c8c83c83c5c0bffbd05a77238a9da817a60c32872eaac3d34586090f9616",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"token_standard\":null}"
+        }
+      ]
+    },
+    {
+      "height": 15,
+      "blocks": [
+        {
+          "hash": "2ff4451254d0bf5fdcf6f1724291d2ff84beb2da5a6904148ff6337cb2c44cd7",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"token_standard\":\"Zts1h0gl8elndqu8wft63kyqet\"}"
+        }
+      ]
+    },
+    {
+      "height": 16,
+      "blocks": [
+        {
+          "hash": "3152d2071ed4b6ad143d0828f677f8e105cbd6244e068670ed89d52e9ebc3b82",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"max\":\"x\"}"
+        }
+      ]
+    },
+    {
+      "height": 17,
+      "blocks": [
+        {
+          "hash": "118b36e9ad42723ce91e2b880d840e0d1301564a71c39d5ae00ecdfcb2fdcc19",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"name\":\"Other\"}"
+        }
+      ]
+    },
+    {
+      "height": 18,
+      "blocks": [
+        {
+          "hash": "34262bb6357d6c1b9fd87df11f205f5fa773f5d22968027048bdf2c31d7e6a57",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"type\":\"public\"}"
+        }
+      ]
+    },
+    {
+      "height": 19,
+      "blocks": [
+        {
+          "hash": "899c6b810457ebed9c1d7f532a58851fcdd04d64b0d9a297fe7720d42c0d0fb5",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"frozen\":true}"
+        }
+      ]
+    },
+    {
+      "height": 20,
+      "blocks": [
+        {
+          "hash": "349db30eac9e3c2052799f64277a68c961d3189ae430c7827491b9ea04bddc8d",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"description\":\"e\"}"
+        }
+      ]
+    },
+    {
+      "height": 21,
+      "blocks": [
+        {
+          "hash": "c3ca32b02e943134654ec19d0c62480635c7e433faf400df18829e26615d4df5",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zbound\",\"name\":\"x\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "b435d705a79c6450c7018bb0f944bc0162fe711c17a09b7cbf67b79b30d2f5b3",
+        "status": "accepted"
+      },
+      {
+        "hash": "d02b8fa65559a6615ad8d77c53a45c00511b203d1809cb07ecffb74827940e79",
+        "status": "accepted"
+      },
+      {
+        "hash": "4335c13f2ea74996ec6ceef56b1d0eae046dc64b9d03a4b5d1984592272d886c",
+        "status": "accepted"
+      },
+      {
+        "hash": "95d57fd20a560d1e5c9b4e02eb1fbe6f898de64d4ba529230f31ee9f31f7c28f",
+        "status": "rejected",
+        "reason": "immutable_field_changed"
+      },
+      {
+        "hash": "6234c8c83c83c5c0bffbd05a77238a9da817a60c32872eaac3d34586090f9616",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "2ff4451254d0bf5fdcf6f1724291d2ff84beb2da5a6904148ff6337cb2c44cd7",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "3152d2071ed4b6ad143d0828f677f8e105cbd6244e068670ed89d52e9ebc3b82",
+        "status": "accepted"
+      },
+      {
+        "hash": "118b36e9ad42723ce91e2b880d840e0d1301564a71c39d5ae00ecdfcb2fdcc19",
+        "status": "rejected",
+        "reason": "immutable_field_changed"
+      },
+      {
+        "hash": "34262bb6357d6c1b9fd87df11f205f5fa773f5d22968027048bdf2c31d7e6a57",
+        "status": "rejected",
+        "reason": "immutable_field_changed"
+      },
+      {
+        "hash": "899c6b810457ebed9c1d7f532a58851fcdd04d64b0d9a297fe7720d42c0d0fb5",
+        "status": "accepted"
+      },
+      {
+        "hash": "349db30eac9e3c2052799f64277a68c961d3189ae430c7827491b9ea04bddc8d",
+        "status": "rejected",
+        "reason": "collection_frozen"
+      },
+      {
+        "hash": "c3ca32b02e943134654ec19d0c62480635c7e433faf400df18829e26615d4df5",
+        "status": "rejected",
+        "reason": "collection_frozen"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zbound",
+        "name": "Bound",
+        "description": "d",
+        "image": null,
+        "url": null,
+        "type": "bound",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "max_supply": "2",
+        "minted": "0",
+        "token_standard": "zts1h0gl8elndqu8wft63kyqet",
+        "slot_count": "2",
+        "frozen": true,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "b435d705a79c6450c7018bb0f944bc0162fe711c17a09b7cbf67b79b30d2f5b3",
+        "updated_height": "19",
+        "updated_block_hash": "899c6b810457ebed9c1d7f532a58851fcdd04d64b0d9a297fe7720d42c0d0fb5"
+      }
+    ],
+    "inscriptions": [],
+    "holdings": [
+      {
+        "collection": "zbound",
+        "slot_id": "1",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "06ff5a822396e0e918ad17a9e13b295d8e60d292f8f6a654765238136172f467"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "2",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "06ff5a822396e0e918ad17a9e13b295d8e60d292f8f6a654765238136172f467"
+      }
+    ]
+  }
+}
