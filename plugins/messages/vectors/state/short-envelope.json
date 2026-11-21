@@ -1,0 +1,22 @@
+{
+  "name": "a 76-byte envelope with the marker is not a message",
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "32b9ee8842b241976d27bcc91b47a8c3af3a04ed32b405a513ab9944ce1e9f29",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGPj4A/YN3QFL7J0oFz2ll7d3Rqmx+jbxIY+2rrPyDby3QseJS8LmYOsRVTXBNIzb+6Teh7UGPaFjDOKkiwHAk01tF5ItM8Kg=="
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "messages": []
+  }
+}

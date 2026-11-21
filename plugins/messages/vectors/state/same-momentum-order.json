@@ -1,0 +1,48 @@
+{
+  "name": "two messages in one momentum are ordered by block hash, not by position",
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "27e5c9ad9f97913a5d34ae1e342c218dda6e6fc89cea1f6497bf29e2724c073c",
+          "type": 2,
+          "from": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwFU3TETFJMYU4/j/JbfF8K2wFa33Pj+EvyODmIK753RukmWJuxG2kRdAFaNh3VTIh16H58YEoMWw4YhEqRv3mPMnVSvrpykf5k="
+        },
+        {
+          "hash": "002cc249864080ad1f16bc204e603a7cd1dafc3eb46ab23195e65335433a736b",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGg7WeCtrUA47eH7vdQA1aWHiSTG4c9gg+fABYSkDPQGuTMKBiNrNYonWNfNdHhuKbzmSoFJRmOgNNUYhTnlshIWOIKCWDwbVo="
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "messages": [
+      {
+        "hash": "002cc249864080ad1f16bc204e603a7cd1dafc3eb46ab23195e65335433a736b",
+        "momentumHeight": 10,
+        "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+        "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+        "version": 1,
+        "dataLength": 77
+      },
+      {
+        "hash": "27e5c9ad9f97913a5d34ae1e342c218dda6e6fc89cea1f6497bf29e2724c073c",
+        "momentumHeight": 10,
+        "from": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+        "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+        "version": 1,
+        "dataLength": 77
+      }
+    ]
+  }
+}

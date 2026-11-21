@@ -1,0 +1,49 @@
+{
+  "name": "an amount of 1, the QSR token, or no token is not a message",
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "4fa436166acfd6281bd43fdf95a87876e48f5ade5873f571647d02481f80395c",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "1",
+          "data_base64": "/3ptcwE17zyNPk//oGJWhvjJChpDLAipjYPEv3LQDtVFho7uOqnfkKwL8BHcr+kpnM8OHWb5o+GDcBSaqJH4YauWYJI7ZUNpTpNhYgo="
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "551a97475a551d63c3811e8fc20e4e67987e3a7fc3aef6a96d21b4adb8935b97",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1qsrxxxxxxxxxxxxxmrhjll",
+          "amount": "0",
+          "data_base64": "/3ptcwF0zsDEkrWGryH4popqMNiUv5HIeWjBTEh+1GarOQ97kElYUPp8XzisomaFGZu3RNab2cb0FGGjjFhXVYFmZ1k5Ig3sFHfZSsA="
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "fbe6bc41ce67d62001739664187d6e0bb168403a55ae08ec8135acd93e24c558",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "amount": "0",
+          "data_base64": "/3ptcwHqCaRW+0WTCEWktY7Bmtoe7pTP3T/XmRDkUcbMpJ7S5/f9l8vdrogLzH95h/yhWPH3eqGQAEfyEGOC4eUu9iYpPzyYXBGJVyk="
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "messages": []
+  }
+}

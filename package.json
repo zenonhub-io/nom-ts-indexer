@@ -23,6 +23,7 @@
     "db:sync-plugins": "tsx src/database/scripts/sync-plugin-migrations.ts",
     "db:backfill-accepted-at": "tsx src/database/scripts/backfill-accepted-at.ts",
     "db:backfill-genesis": "tsx src/database/scripts/backfill-genesis.ts",
+    "messages:reset": "tsx plugins/messages/scripts/reset.ts",
     "lock:clear": "tsx src/scripts/clear-locks.ts",
     "test": "vitest run",
     "test:watch": "vitest",

@@ -1,0 +1,31 @@
+{
+  "name": "a message to the zero address is a message",
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "35987a457eb12acdbb9af7b44cdfc125e9dafdd2003e255edccc5706f0df275b",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqsggv2f",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwHYeLaKdBqL/0lMvwnzdDev9v9Pk9MT3EgRYPK/cpHr6SZdliRNOP2Ut0QiPio7llOKiuziM5BxL5YN+lBeG+NJYb/+amzm6Ds="
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "messages": [
+      {
+        "hash": "35987a457eb12acdbb9af7b44cdfc125e9dafdd2003e255edccc5706f0df275b",
+        "momentumHeight": 10,
+        "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+        "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqsggv2f",
+        "version": 1,
+        "dataLength": 77
+      }
+    ]
+  }
+}

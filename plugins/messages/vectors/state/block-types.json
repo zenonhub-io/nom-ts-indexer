@@ -1,0 +1,64 @@
+{
+  "name": "a valid envelope on block types 1, 3, 4 and 5 is not a message",
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "045fd092a7a4db5334c89e91c7831d57a695c10b2d5b12e485197e434457abe1",
+          "type": 1,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGKBVfmRvGTJJBXRXOhdo7dwwy/9rRNSzso/fAOksL+bl4N2hrMM8WqXs44Ht8iCP7UCCFih60TihN5+3Pejs+ncpVxS4PtCHM="
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "cc6b938e84ccb4107c37e647836383231613e4f29899e5c9aa8dca2c6dc0bbf4",
+          "type": 3,
+          "from": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGWX0hjUc2Y5WsgbqHjrLZJ3afqj/R94QJ9hV7m/YS2IjGax1zl7WlWvRJWULOlf4wXNDxZBYpK23zFO5IRpj2DQ9TCwnrx+fo="
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "812d8d81a693bb05c1d19075f1a05d5aae714a5eacd6e104941f6a4b616b06fa",
+          "type": 4,
+          "from": "z1qxemdeddedxt0kenxxxxxxxxxxxxxxxxh9amk0",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGJPNBuI9HpHoxm1CbOesg96ndfvAMM4DdTVwVQEcN3NAr3y29XJsnsYlwtQ5kD0ZB7/zPtSy75yB5Ivp5jp9iE/9D1N/zY0u0="
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "631a6896ca306c96a2f10611bdf620c315986f49977595e1515e49417d6320d1",
+          "type": 5,
+          "from": "z1qxemdeddedxt0kenxxxxxxxxxxxxxxxxh9amk0",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwEE8/xJXqJzwfhKOUbNuXjd5orSN1QlNPUwLYmiGS5l6+tm0W6zmVmRaiB7zcDnOFB9TBfNvxKmC5a3qSuuRP2bxSPIb94+hXo="
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "messages": []
+  }
+}
