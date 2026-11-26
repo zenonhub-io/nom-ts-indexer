@@ -147,6 +147,19 @@ describe('start check', () => {
 });
 
 describe('reset', () => {
+  it('refuses to start after a reset that ran while the indexer was live', async () => {
+    const momentums = await scriptChain(db());
+    await createPlugin().init(context());
+    const pipeline = new Pipeline(db());
+    await pipeline.process(momentums[0].events[0]);
+    await resetPlugin(db());
+    await pipeline.process(momentums[1].events[2]);
+
+    await expect(createPlugin().init(context())).rejects.toThrow(
+      'balances reset ran while the indexer was running',
+    );
+  });
+
   it('empties the tables and the watermark, and a replay restores the rows', async () => {
     const { pluginRegistry } = await import('../../../../src/services/plugin-registry.js');
     const momentums = await scriptChain(db());

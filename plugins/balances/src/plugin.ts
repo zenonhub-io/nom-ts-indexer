@@ -40,6 +40,12 @@ export function createPlugin(): ZenonIndexerPlugin {
         }
       }
 
+      if (!state.genesis_applied && BigInt(state.cursor_block_id) > 0n) {
+        throw new Error(
+          'balances reset ran while the indexer was running: stop the indexer and run npm run balances:reset again',
+        );
+      }
+
       if (!state.genesis_applied) {
         const watermark = await ctx
           .db('indexer_plugin_state')
