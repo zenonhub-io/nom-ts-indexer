@@ -4,6 +4,6 @@
     "noEmit": true,
     "rootDir": "."
   },
-  "include": ["src/**/*", "tests/**/*", "plugins/*/src/**/*", "plugins/*/tests/**/*", "vitest.config.ts", "vitest.db.config.ts"],
+  "include": ["src/**/*", "tests/**/*", "plugins/*/src/**/*", "plugins/*/tests/**/*", "plugins/*/scripts/**/*", "vitest.config.ts", "vitest.db.config.ts"],
   "exclude": ["node_modules", "dist", "plugins/*/dist"]
 }

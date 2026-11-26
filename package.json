@@ -24,6 +24,8 @@
     "db:backfill-accepted-at": "tsx src/database/scripts/backfill-accepted-at.ts",
     "db:backfill-genesis": "tsx src/database/scripts/backfill-genesis.ts",
     "lock:clear": "tsx src/scripts/clear-locks.ts",
+    "balances:reset": "tsx plugins/balances/scripts/reset.ts",
+    "balances:check": "tsx plugins/balances/scripts/check.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",

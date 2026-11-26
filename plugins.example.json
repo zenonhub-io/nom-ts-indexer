@@ -1,9 +1,8 @@
 {
   "plugins": [
     {
-      "package": "@zenon/example-plugin",
-      "enabled": false,
-      "config": {}
+      "package": "./plugins/balances",
+      "enabled": true
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "GenesisTimestampSec": 1637712000,
+  "GenesisBlocks": {
+    "Blocks": [
+      {
+        "Address": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+        "BalanceList": {
+          "zts1znnxxxxxxxxxxxxx9z4ulx": "1000",
+          "zts1qsrxxxxxxxxxxxxxmrhjll": "500"
+        }
+      },
+      {
+        "Address": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+        "BalanceList": {
+          "zts1znnxxxxxxxxxxxxx9z4ulx": "200"
+        }
+      },
+      {
+        "Address": "z1qqcam4ycu0ta8333hx38r5j2z3ry9jjfxkc7t5",
+        "BalanceList": {
+          "zts1znnxxxxxxxxxxxxx9z4ulx": "5",
+          "zts1qsrxxxxxxxxxxxxxmrhjll": "9"
+        }
+      },
+      {
+        "Address": "z1qpeet8dcjg0m6x6m3tg437wnc42aa2nez2fzth",
+        "BalanceList": {
+          "zts1znnxxxxxxxxxxxxx9z4ulx": "0"
+        }
+      },
+      {
+        "Address": "z1qqcam4ycu0ta8333hx38r5j2z3ry9jjfxkc7t5",
+        "BalanceList": {
+          "zts1znnxxxxxxxxxxxxx9z4ulx": "7"
+        }
+      }
+    ]
+  }
+}
