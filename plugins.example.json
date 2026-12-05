@@ -8,6 +8,10 @@
     {
       "package": "./plugins/messages",
       "enabled": true
+    },
+    {
+      "package": "./plugins/balances",
+      "enabled": true
     }
   ]
 }

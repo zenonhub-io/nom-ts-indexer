@@ -1,0 +1,10 @@
+{
+  "name": "@zenon/balances",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/plugins/balances/src/index.js",
+  "scripts": {
+    "build": "tsc"
+  }
+}
