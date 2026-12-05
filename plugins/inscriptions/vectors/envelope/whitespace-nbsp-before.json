@@ -1,0 +1,8 @@
+{
+  "name": "a no-break space before the object is not JSON whitespace",
+  "data_base64": "wqB7InAiOiJ6cmMtMzIxIiwib3AiOiJjb2xsZWN0aW9uIn0=",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

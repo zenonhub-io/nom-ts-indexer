@@ -1,0 +1,7 @@
+{
+  "name": "duplicate values inside arrays are not duplicate keys",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJhIjpbIngiLCJ4Il19fQ==",
+  "expect": {
+    "envelope": true
+  }
+}

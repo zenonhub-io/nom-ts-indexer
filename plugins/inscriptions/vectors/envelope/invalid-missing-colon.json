@@ -1,0 +1,8 @@
+{
+  "name": "missing colon",
+  "data_base64": "eyJwIiAienJjLTMyMSJ9",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

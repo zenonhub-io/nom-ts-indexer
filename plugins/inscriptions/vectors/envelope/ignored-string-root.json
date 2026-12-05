@@ -1,0 +1,8 @@
+{
+  "name": "string root",
+  "data_base64": "InpyYy0zMjEi",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

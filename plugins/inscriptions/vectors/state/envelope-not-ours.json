@@ -1,0 +1,114 @@
+{
+  "name": "data that is not an envelope leaves no trace",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "50e97acf2bf0469ffe7e3bb1b6d988388992181b5fe7ff5271e60c08d79c09be",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "hello"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "1354aed7221639ca2eb1bd4d88e01131300baf22bfd0b9d973509b7905ece0ea",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"other\",\"op\":\"collection\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "d631bd825fc5fce327f7e499a06c0a13738088f20a1ab19faa28a20303908e86",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"op\":\"collection\"}"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "07da932b57bd29199cf24bd24809bb99dd1b843945fdc4beda916d159589189a",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "[1,2,3]"
+        }
+      ]
+    },
+    {
+      "height": 14,
+      "blocks": [
+        {
+          "hash": "75f2cfefbd0e05f8ba5cdf9c4ff43709d72d143dbe7b577c4880ea67ee6d3572",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{bad json"
+        }
+      ]
+    },
+    {
+      "height": 15,
+      "blocks": [
+        {
+          "hash": "a31716ea09a600d8791c253d1a1f726807e02e4d9ffb1cfeaeecbb009003889a",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": ""
+        }
+      ]
+    },
+    {
+      "height": 16,
+      "blocks": [
+        {
+          "hash": "0830825dd41790b0844c91cd867ce0dc632a3ca310470392bec587de0cf24f2c",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"other\",\"note\":\"zrc-321\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [],
+    "collections": [],
+    "inscriptions": [],
+    "holdings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "booleans and nulls anywhere",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImZyb3plbiI6dHJ1ZSwiZXh0Ijp7ImEiOm51bGwsImIiOmZhbHNlfX0=",
+  "expect": {
+    "envelope": true
+  }
+}

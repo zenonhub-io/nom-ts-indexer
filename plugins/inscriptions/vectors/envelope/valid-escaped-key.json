@@ -1,0 +1,7 @@
+{
+  "name": "an escaped key equals its decoded form",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsIlx1MDA3M2x1ZyI6ImEifQ==",
+  "expect": {
+    "envelope": true
+  }
+}

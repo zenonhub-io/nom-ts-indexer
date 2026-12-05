@@ -1,0 +1,8 @@
+{
+  "name": "a form feed before the object is not JSON whitespace",
+  "data_base64": "DHsicCI6InpyYy0zMjEiLCJvcCI6ImNvbGxlY3Rpb24ifQ==",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "zero",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJuIjowfX0=",
+  "expect": {
+    "envelope": true
+  }
+}

@@ -1,0 +1,439 @@
+{
+  "name": "refuses collections missing or breaking a required rule",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "e4a91d44d176aa003dfe264173f5baaf118b24076c21192fefce7ae563daf7dc",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "0cb1d413f12fed13fefcbe924a2cbc40e8dca520e6b9c06bd5af9cd1a49e12d4",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":null,\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "6fe97f2878eef4e2929bebd612cf17856a323f3a618002481eeea86c7d5babe9",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "6f21cf8910d4182254fba881321e2b89fdcf30bec079b5fca161adc5eccb1dc5",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\"}"
+        }
+      ]
+    },
+    {
+      "height": 14,
+      "blocks": [
+        {
+          "hash": "5cab563eb0b223247f084d3f437e79b33d982e94bad983ec6d7b8197d6aa5784",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":0}"
+        }
+      ]
+    },
+    {
+      "height": 15,
+      "blocks": [
+        {
+          "hash": "2303e11c115bbc726b5c2d6e418fb1b7109e35ef5f5d8c4086d6208756e94366",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"0\"}"
+        }
+      ]
+    },
+    {
+      "height": 16,
+      "blocks": [
+        {
+          "hash": "175da9207cc7261161e4a2fcd2a3b79cbe19ebd027f01e3bc68ab51f346250b0",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"01\"}"
+        }
+      ]
+    },
+    {
+      "height": 17,
+      "blocks": [
+        {
+          "hash": "26ababd5c30b73bcea678169b870889997d52b12f6b5a49530d674a45a872264",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"9007199254740992\"}"
+        }
+      ]
+    },
+    {
+      "height": 18,
+      "blocks": [
+        {
+          "hash": "02d7714f1754ba342cabb36457e963aa11309425fe3c90fe2f94d86864812cbe",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 19,
+      "blocks": [
+        {
+          "hash": "a077fa177c3edfdd7ea1c8397864161b5981009d058a76f58a51b53a140250f4",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"Public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 20,
+      "blocks": [
+        {
+          "hash": "7e86069f68b9dffb91e699a51eeb0bdf0a4d7666b4348936541ce4377c7759e4",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 21,
+      "blocks": [
+        {
+          "hash": "dfaeea07945cc130c078ab12c1c9ea9e47f24e08463e01ecac3272be913e425e",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 22,
+      "blocks": [
+        {
+          "hash": "5998f438534ddb59f67a221cc1e009d940a49a64653ddb5b113c76b3e7c42e5b",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"a_b\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 23,
+      "blocks": [
+        {
+          "hash": "e0476c3e16a6643b85d7ae99775c24834c86dd7dab60f7ee732ebdc792602212",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"İstanbul\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 24,
+      "blocks": [
+        {
+          "hash": "0168bde26fab9b42949c09a002187630f44f0ab387457822724fb4f97914fb61",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":5,\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\"}"
+        }
+      ]
+    },
+    {
+      "height": 25,
+      "blocks": [
+        {
+          "hash": "8c89e2cd722d3fba556e287e5ecba8dcb9f37560db568cbee82012828aa9a1af",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"image\":\"http://example.com/a.png\"}"
+        }
+      ]
+    },
+    {
+      "height": 26,
+      "blocks": [
+        {
+          "hash": "6b258ac7d354713c253d8aff157efa3ae5b0c29095552a9314ea1bc2c1c57203",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"url\":\"ipfs://\"}"
+        }
+      ]
+    },
+    {
+      "height": 27,
+      "blocks": [
+        {
+          "hash": "3025751dd8e1a1fc8726f635c4ad157366cd2e47ff6967d393e2c7bbb4c21fb2",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"frozen\":\"true\"}"
+        }
+      ]
+    },
+    {
+      "height": 28,
+      "blocks": [
+        {
+          "hash": "83fe89e622a01cb9052faccaa64f52a80262a86ec2fdfc7893f5170e39a58f1b",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"frozen\":null}"
+        }
+      ]
+    },
+    {
+      "height": 29,
+      "blocks": [
+        {
+          "hash": "f72e25158acd372a1ebca5b8befc143d0d8f39410109461bcec9bb6defb1fa03",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"ext\":[]}"
+        }
+      ]
+    },
+    {
+      "height": 30,
+      "blocks": [
+        {
+          "hash": "b7177aa7b7773f7f5c0c431b006b137b59e72f395ab8d090714109e6d07930e3",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"updater\":null}"
+        }
+      ]
+    },
+    {
+      "height": 31,
+      "blocks": [
+        {
+          "hash": "e804a722f42586cab464df83366dcca0df55602f7966eab4139fd24381305806",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"updater\":\"nope\"}"
+        }
+      ]
+    },
+    {
+      "height": 32,
+      "blocks": [
+        {
+          "hash": "c023df2443070009e6ab429a70c68a2df97c03f82d7b4bbe16a1bbab3de888e3",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"creator\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9\"}"
+        }
+      ]
+    },
+    {
+      "height": 33,
+      "blocks": [
+        {
+          "hash": "a31e10632cde70c7a6ff406ef77d9ee053df9c5b5a76fcb252adf13e236bc8ad",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"bound\",\"token_standard\":\"zts1qsrxxxxxxxxxxxxxmrhjll\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "e4a91d44d176aa003dfe264173f5baaf118b24076c21192fefce7ae563daf7dc",
+        "status": "rejected",
+        "reason": "missing_field"
+      },
+      {
+        "hash": "0cb1d413f12fed13fefcbe924a2cbc40e8dca520e6b9c06bd5af9cd1a49e12d4",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "6fe97f2878eef4e2929bebd612cf17856a323f3a618002481eeea86c7d5babe9",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "6f21cf8910d4182254fba881321e2b89fdcf30bec079b5fca161adc5eccb1dc5",
+        "status": "rejected",
+        "reason": "missing_field"
+      },
+      {
+        "hash": "5cab563eb0b223247f084d3f437e79b33d982e94bad983ec6d7b8197d6aa5784",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "2303e11c115bbc726b5c2d6e418fb1b7109e35ef5f5d8c4086d6208756e94366",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "175da9207cc7261161e4a2fcd2a3b79cbe19ebd027f01e3bc68ab51f346250b0",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "26ababd5c30b73bcea678169b870889997d52b12f6b5a49530d674a45a872264",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "02d7714f1754ba342cabb36457e963aa11309425fe3c90fe2f94d86864812cbe",
+        "status": "rejected",
+        "reason": "missing_field"
+      },
+      {
+        "hash": "a077fa177c3edfdd7ea1c8397864161b5981009d058a76f58a51b53a140250f4",
+        "status": "rejected",
+        "reason": "invalid_op"
+      },
+      {
+        "hash": "7e86069f68b9dffb91e699a51eeb0bdf0a4d7666b4348936541ce4377c7759e4",
+        "status": "rejected",
+        "reason": "missing_field"
+      },
+      {
+        "hash": "dfaeea07945cc130c078ab12c1c9ea9e47f24e08463e01ecac3272be913e425e",
+        "status": "rejected",
+        "reason": "invalid_slug"
+      },
+      {
+        "hash": "5998f438534ddb59f67a221cc1e009d940a49a64653ddb5b113c76b3e7c42e5b",
+        "status": "rejected",
+        "reason": "invalid_slug"
+      },
+      {
+        "hash": "e0476c3e16a6643b85d7ae99775c24834c86dd7dab60f7ee732ebdc792602212",
+        "status": "rejected",
+        "reason": "invalid_slug"
+      },
+      {
+        "hash": "0168bde26fab9b42949c09a002187630f44f0ab387457822724fb4f97914fb61",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "8c89e2cd722d3fba556e287e5ecba8dcb9f37560db568cbee82012828aa9a1af",
+        "status": "rejected",
+        "reason": "invalid_uri"
+      },
+      {
+        "hash": "6b258ac7d354713c253d8aff157efa3ae5b0c29095552a9314ea1bc2c1c57203",
+        "status": "rejected",
+        "reason": "invalid_uri"
+      },
+      {
+        "hash": "3025751dd8e1a1fc8726f635c4ad157366cd2e47ff6967d393e2c7bbb4c21fb2",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "83fe89e622a01cb9052faccaa64f52a80262a86ec2fdfc7893f5170e39a58f1b",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "f72e25158acd372a1ebca5b8befc143d0d8f39410109461bcec9bb6defb1fa03",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "b7177aa7b7773f7f5c0c431b006b137b59e72f395ab8d090714109e6d07930e3",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "e804a722f42586cab464df83366dcca0df55602f7966eab4139fd24381305806",
+        "status": "rejected",
+        "reason": "invalid_address"
+      },
+      {
+        "hash": "c023df2443070009e6ab429a70c68a2df97c03f82d7b4bbe16a1bbab3de888e3",
+        "status": "rejected",
+        "reason": "wrong_sender"
+      },
+      {
+        "hash": "a31e10632cde70c7a6ff406ef77d9ee053df9c5b5a76fcb252adf13e236bc8ad",
+        "status": "rejected",
+        "reason": "token_not_eligible"
+      }
+    ],
+    "collections": [],
+    "inscriptions": [],
+    "holdings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "a byte order mark precedes the object",
+  "data_base64": "77u/eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiJ9",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

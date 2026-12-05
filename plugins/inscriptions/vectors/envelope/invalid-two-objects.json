@@ -1,0 +1,8 @@
+{
+  "name": "two objects in one data",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiJ9eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiJ9",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

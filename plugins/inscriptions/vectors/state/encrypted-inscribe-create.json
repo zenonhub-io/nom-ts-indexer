@@ -1,0 +1,174 @@
+{
+  "name": "creates encrypted inscriptions and ignores outer metadata",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "272ca5a866372c145ffe4faec796dbea762dc213dfeae5360f88d353bb632f40",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"secret\",\"name\":\"Secret\",\"type\":\"encrypted\",\"max\":\"5\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "ca87825fc92c8ba0f4f1af797f9e92578ab9f51e0e809249f4639657f3750ad8",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "aa37fcbe6ed3b0d4971411a690c7379066c8befe89110e01805fb150639af634",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc=\",\"recipient\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9\",\"name\":\"visible\",\"image\":\"ipfs://Qm1\",\"ext\":{\"a\":1}}"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "d0c130b9d3f0f9423b753dec94fb2617584f4ae07bce3249d0a8dffafa1358c7",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"secret\",\"enc\":\"box_seal\",\"payload\":\"BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH\",\"name\":5,\"image\":false,\"ext\":\"x\",\"description\":7}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "272ca5a866372c145ffe4faec796dbea762dc213dfeae5360f88d353bb632f40",
+        "status": "accepted"
+      },
+      {
+        "hash": "ca87825fc92c8ba0f4f1af797f9e92578ab9f51e0e809249f4639657f3750ad8",
+        "status": "accepted"
+      },
+      {
+        "hash": "aa37fcbe6ed3b0d4971411a690c7379066c8befe89110e01805fb150639af634",
+        "status": "accepted"
+      },
+      {
+        "hash": "d0c130b9d3f0f9423b753dec94fb2617584f4ae07bce3249d0a8dffafa1358c7",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "secret",
+        "name": "Secret",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "encrypted",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "max_supply": "5",
+        "minted": "3",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "272ca5a866372c145ffe4faec796dbea762dc213dfeae5360f88d353bb632f40",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [
+      {
+        "inscription_id": "secret-1",
+        "collection": "secret",
+        "number": "1",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "11",
+        "inscribe_block_hash": "ca87825fc92c8ba0f4f1af797f9e92578ab9f51e0e809249f4639657f3750ad8",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "inscription_id": "secret-2",
+        "collection": "secret",
+        "number": "2",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwc=",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "12",
+        "inscribe_block_hash": "aa37fcbe6ed3b0d4971411a690c7379066c8befe89110e01805fb150639af634",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "inscription_id": "secret-3",
+        "collection": "secret",
+        "number": "3",
+        "name": null,
+        "image": null,
+        "enc": "box_seal",
+        "payload": "BwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcH",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": null,
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "13",
+        "inscribe_block_hash": "d0c130b9d3f0f9423b753dec94fb2617584f4ae07bce3249d0a8dffafa1358c7",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "holdings": []
+  }
+}

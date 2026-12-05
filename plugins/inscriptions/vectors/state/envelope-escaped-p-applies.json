@@ -1,0 +1,104 @@
+{
+  "name": "an envelope whose p is written with escapes applies",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "d429389482913c074f0179098e564768af32a59e9c30a15960b5579c0ebee6b8",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": "{\"\\u0070\":\"zrc\\u002d321\",\"op\":\"collection\",\"slug\":\"esc\",\"name\":\"Esc\",\"type\":\"public\",\"max\":\"3\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "759c6e951484b3fcbed910ee7de19870227cd5f313e4992b173ed1af27014265",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "data_utf8": " \n{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"ws\",\"name\":\"Ws\",\"type\":\"public\",\"max\":\"3\"}\n"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "d429389482913c074f0179098e564768af32a59e9c30a15960b5579c0ebee6b8",
+        "status": "accepted"
+      },
+      {
+        "hash": "759c6e951484b3fcbed910ee7de19870227cd5f313e4992b173ed1af27014265",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "esc",
+        "name": "Esc",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "public",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "max_supply": "3",
+        "minted": "0",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "d429389482913c074f0179098e564768af32a59e9c30a15960b5579c0ebee6b8",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "slug": "ws",
+        "name": "Ws",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "public",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "max_supply": "3",
+        "minted": "0",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "11",
+        "deploy_block_hash": "759c6e951484b3fcbed910ee7de19870227cd5f313e4992b173ed1af27014265",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [],
+    "holdings": []
+  }
+}

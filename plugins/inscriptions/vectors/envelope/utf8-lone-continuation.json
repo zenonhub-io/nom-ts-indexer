@@ -1,0 +1,8 @@
+{
+  "name": "a lone continuation byte",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsIm5hbWUiOiKAIn0=",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

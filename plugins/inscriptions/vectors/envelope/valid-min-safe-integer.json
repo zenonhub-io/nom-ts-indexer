@@ -1,0 +1,7 @@
+{
+  "name": "smallest safe integer",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsImV4dCI6eyJuIjotOTAwNzE5OTI1NDc0MDk5MX19",
+  "expect": {
+    "envelope": true
+  }
+}

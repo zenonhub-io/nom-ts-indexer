@@ -1,0 +1,524 @@
+{
+  "name": "registration checks the IssueToken call, the issuer and the supply cap",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "tokens": [
+    {
+      "token_standard": "zts1gavxkgvst9ht2faqzyw07s",
+      "issue_hash": "8a1b0908613abdb42a64cf5cab8f7457892ed97eef0ae93fa04eb50880abde0f",
+      "receive_hash": "018b79a2aaff659460828e95b12d49fffee8536e0b9c64d461344430a1e07695",
+      "supply_hash": "23e5ac23e45e4d91dfd97076f478b504dac51dd791940c82f8e4c918b3f3d155",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 10
+    },
+    {
+      "token_standard": "zts1ln3zs8tdumv8gqyl9udu6l",
+      "issue_hash": "058968be3623412f2e165063dea1d9b40d5109e8c0c25b28b2c70979d696137e",
+      "receive_hash": "8338e11181e6ed3f3e49e7608afb80cb7179141253dba8cf53f20f5cef98f510",
+      "supply_hash": "f6509c89f5a4a7d4495663d63b0a909c720116667635511ea736466551dde671",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2
+    },
+    {
+      "token_standard": "zts17dx8xprfl7pus0hnx3j7j3",
+      "issue_hash": "3854a691e68999355ff270599b33cc847e52052fa913c3d1cd9f6e7116a16bb7",
+      "receive_hash": "51a34cc6996e88bbc0047bc5c4053dc94e5d1d81320e6353b2d33afefb9ab5d4",
+      "supply_hash": "d51743eaffd82ccbcbf7ff9ae681a78b12060c5338e358ecd3f09bcdb4892cf1",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": true,
+      "total_supply": "2",
+      "issued_at_height": 2
+    },
+    {
+      "token_standard": "zts120zrqrm66f0cwdxjy8d4qn",
+      "issue_hash": "8cc4fa5dd2a7f04a987ffa179e605ed7351c34d5e654b449dea29f0354f403cc",
+      "receive_hash": "baca44828fc06105789d70b9b7b89c5b1129b3fe9f964faf5f60073039619da0",
+      "supply_hash": "1d21ebc761964917af012a4f0078c2ed899d29f5cfbe1bdaac5ae74c1212a700",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 1,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2
+    },
+    {
+      "token_standard": "zts1umkzdwtf8azwjkmhnfrxu5",
+      "issue_hash": "2b3ff5fd61b9ca62f5cf758acd2702f64f8806ae3a671aa5ca87c212b60bf088",
+      "receive_hash": "167524e4b58372ee716e75231511fcad9b0c795393aeafcc6468f7d89871324d",
+      "supply_hash": "3b76eefd6aa31415a3021dde09abca0fe5fde9f2603ad342b6a49159ccc0ccd2",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "10001",
+      "issued_at_height": 2
+    },
+    {
+      "token_standard": "zts1ssx06w0x46cqr8fevlyxt5",
+      "issue_hash": "597fa66a18daeb8479d628a8a6c4b363390aab25aef9e1793f913c5b43e94cef",
+      "receive_hash": "ead2130cd5ac95c68452b9e85a4fe47d80b88006810a55828f77b791efa3992a",
+      "supply_hash": "0d5fd0a2777a262096972990bafad76e59e0f6e9cb4f501919a3530c437307bd",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2,
+      "call_status": 2
+    },
+    {
+      "token_standard": "zts1fapczu59hgfx733kgwv83f",
+      "issue_hash": "0413423a5672ddaa50f11208bebc14b55739618afbe196ec2779fabafc288bdc",
+      "receive_hash": "036cbec8c4f684b9f317985c8d7306fb9906e722c1a1236cd7dee51b77dec0b8",
+      "supply_hash": "91fbb1685976c21292a7fc12fcb9076c7d20f79d9092dd0131277300cf2d64a0",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2,
+      "current_owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9"
+    },
+    {
+      "token_standard": "zts1euxvk6cghpltswhe6cs0au",
+      "issue_hash": "dd06011a65af02e6933e0d4170e84844a8ddfc318bda40f43772ab59ae1b2aa7",
+      "receive_hash": "ad8b63a7d82db51d021ef8da71a9ad421d34517aa820e3b1855fc4a35a327326",
+      "supply_hash": "2fc3ac445c6e3d67aa5243d2225f96fdc3dbc33ef1555afd3900547337290c33",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2
+    },
+    {
+      "token_standard": "zts1pk5etdf7acmm583wl0c4ju",
+      "issue_hash": "aebadecdd8176436d21ff1207fc4c6b7a14be88c14beb3df6d25ed1d8b8b5536",
+      "receive_hash": "5d9dc5ce7d9af87dc6f0b83d771001ed3ce7dc7cafc15877d410239582fa43e7",
+      "supply_hash": "b8402bc3232229697669122c2e3ab4d96559c32fc8bce991f3e8be85dc81f8b9",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "2",
+      "issued_at_height": 2
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "c845b0fb1fd602f083da14ff46cd677138bd393bb09f2b1f39a5773c73a959c6",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"same\",\"name\":\"S\",\"type\":\"bound\",\"token_standard\":\"zts1gavxkgvst9ht2faqzyw07s\"}"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "3e831ee018633bdba397e57093ab474d8cbfe64b346812a5becea6b58308f307",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"same2\",\"name\":\"S\",\"type\":\"bound\",\"token_standard\":\"zts1gavxkgvst9ht2faqzyw07s\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "65b212fd7f48ecdc85f0d0851ebeb6e01e5da4832379de4a67f3776e0cd7bc2f",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"ok\",\"name\":\"O\",\"type\":\"bound\",\"token_standard\":\"zts1ln3zs8tdumv8gqyl9udu6l\"}"
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "blocks": [
+        {
+          "hash": "69266b4af62fcdfa63eacbfe78152e3dc9fc0a0a8f30cda8f06782e60e7c206b",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"dup\",\"name\":\"D\",\"type\":\"bound\",\"token_standard\":\"zts1ln3zs8tdumv8gqyl9udu6l\"}"
+        }
+      ]
+    },
+    {
+      "height": 14,
+      "blocks": [
+        {
+          "hash": "76ba956fe21a426c94139d69742b1b759aab9d4a596f404590c6557c1f9edfd2",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"upper\",\"name\":\"D\",\"type\":\"bound\",\"token_standard\":\"ZTS1LN3ZS8TDUMV8GQYL9UDU6L\"}"
+        }
+      ]
+    },
+    {
+      "height": 15,
+      "blocks": [
+        {
+          "hash": "3c33e69ea5179d6d83f4c9e4519e8caefa2ff2e1b4fcdac104edf4a9354b9ac7",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"mint\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts17dx8xprfl7pus0hnx3j7j3\"}"
+        }
+      ]
+    },
+    {
+      "height": 16,
+      "blocks": [
+        {
+          "hash": "1f277cde794f7298cb8cbe406273ae65f836496c0396e25265a4732af454114c",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"dec\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts120zrqrm66f0cwdxjy8d4qn\"}"
+        }
+      ]
+    },
+    {
+      "height": 17,
+      "blocks": [
+        {
+          "hash": "ec09404a539cef0eb365e496bb936742084085117d39eaf13eaf7f0f9171449e",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"big\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts1umkzdwtf8azwjkmhnfrxu5\"}"
+        }
+      ]
+    },
+    {
+      "height": 18,
+      "blocks": [
+        {
+          "hash": "1a59d943037a583b661d47065a2e997a8feff4ddd881361bf50cb910d0fa8620",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"failed\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts1ssx06w0x46cqr8fevlyxt5\"}"
+        }
+      ]
+    },
+    {
+      "height": 19,
+      "blocks": [
+        {
+          "hash": "4841425786a949eb52cc6c7ef5a8713a02f7908512cf3819343ae31c76aac995",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"owned\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts1fapczu59hgfx733kgwv83f\"}"
+        }
+      ]
+    },
+    {
+      "height": 20,
+      "blocks": [
+        {
+          "hash": "0672d283e6199ae045dd40e436252f4f15bb874a2648ae14ffe684d7cce553a0",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"owned\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts1fapczu59hgfx733kgwv83f\"}"
+        }
+      ]
+    },
+    {
+      "height": 21,
+      "blocks": [
+        {
+          "hash": "dde819bbf6cbbc0c9499ab9963f4ac0d2b8999daeb0bec5e5c2bc1c826717c5e",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"unknown\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts1qsrxxxxxxxxxxxxxmrhjll\"}"
+        }
+      ]
+    },
+    {
+      "height": 22,
+      "blocks": [
+        {
+          "hash": "619a128955a2e8bd51c207c5859d6604c581aefd2947c541dd883c1ef9a0c813",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"withmax\",\"name\":\"M\",\"type\":\"bound\",\"max\":\"2\",\"token_standard\":\"zts1ln3zs8tdumv8gqyl9udu6l\"}"
+        }
+      ]
+    },
+    {
+      "height": 23,
+      "blocks": [
+        {
+          "hash": "6f669a6ebdaac054d924eea9ae07e56ee6d46d1c8313d2e811243fbf9ec3db9b",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"mixedcase\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"Zts1pk5etdf7acmm583wl0c4ju\"}"
+        }
+      ]
+    },
+    {
+      "height": 24,
+      "blocks": [
+        {
+          "hash": "5fc7a4af435cd921d84c8173b7707e6d787a1f88cc32fa74ce0f489b20c0a5e0",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"nots\",\"name\":\"M\",\"type\":\"bound\"}"
+        }
+      ]
+    },
+    {
+      "height": 25,
+      "blocks": [
+        {
+          "hash": "4fcb0d858eaf7a84268c7ec56b3c375a2dd420925a5782f6250adf9060626c7e",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"numts\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":5}"
+        }
+      ]
+    },
+    {
+      "height": 26,
+      "blocks": [
+        {
+          "hash": "793f957fa9aaea9d6b46fe67b20c8b40308cd0d07e44227b520b1a68906b2964",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"badcreator\",\"name\":\"M\",\"type\":\"bound\",\"token_standard\":\"zts1euxvk6cghpltswhe6cs0au\",\"creator\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "c845b0fb1fd602f083da14ff46cd677138bd393bb09f2b1f39a5773c73a959c6",
+        "status": "rejected",
+        "reason": "token_not_eligible"
+      },
+      {
+        "hash": "3e831ee018633bdba397e57093ab474d8cbfe64b346812a5becea6b58308f307",
+        "status": "accepted"
+      },
+      {
+        "hash": "65b212fd7f48ecdc85f0d0851ebeb6e01e5da4832379de4a67f3776e0cd7bc2f",
+        "status": "accepted"
+      },
+      {
+        "hash": "69266b4af62fcdfa63eacbfe78152e3dc9fc0a0a8f30cda8f06782e60e7c206b",
+        "status": "rejected",
+        "reason": "token_already_bound"
+      },
+      {
+        "hash": "76ba956fe21a426c94139d69742b1b759aab9d4a596f404590c6557c1f9edfd2",
+        "status": "rejected",
+        "reason": "token_already_bound"
+      },
+      {
+        "hash": "3c33e69ea5179d6d83f4c9e4519e8caefa2ff2e1b4fcdac104edf4a9354b9ac7",
+        "status": "rejected",
+        "reason": "token_not_eligible"
+      },
+      {
+        "hash": "1f277cde794f7298cb8cbe406273ae65f836496c0396e25265a4732af454114c",
+        "status": "rejected",
+        "reason": "token_not_eligible"
+      },
+      {
+        "hash": "ec09404a539cef0eb365e496bb936742084085117d39eaf13eaf7f0f9171449e",
+        "status": "rejected",
+        "reason": "bound_supply_too_large"
+      },
+      {
+        "hash": "1a59d943037a583b661d47065a2e997a8feff4ddd881361bf50cb910d0fa8620",
+        "status": "rejected",
+        "reason": "token_not_eligible"
+      },
+      {
+        "hash": "4841425786a949eb52cc6c7ef5a8713a02f7908512cf3819343ae31c76aac995",
+        "status": "rejected",
+        "reason": "not_token_issuer"
+      },
+      {
+        "hash": "0672d283e6199ae045dd40e436252f4f15bb874a2648ae14ffe684d7cce553a0",
+        "status": "accepted"
+      },
+      {
+        "hash": "dde819bbf6cbbc0c9499ab9963f4ac0d2b8999daeb0bec5e5c2bc1c826717c5e",
+        "status": "rejected",
+        "reason": "token_not_eligible"
+      },
+      {
+        "hash": "619a128955a2e8bd51c207c5859d6604c581aefd2947c541dd883c1ef9a0c813",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "6f669a6ebdaac054d924eea9ae07e56ee6d46d1c8313d2e811243fbf9ec3db9b",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "5fc7a4af435cd921d84c8173b7707e6d787a1f88cc32fa74ce0f489b20c0a5e0",
+        "status": "rejected",
+        "reason": "missing_field"
+      },
+      {
+        "hash": "4fcb0d858eaf7a84268c7ec56b3c375a2dd420925a5782f6250adf9060626c7e",
+        "status": "rejected",
+        "reason": "invalid_field"
+      },
+      {
+        "hash": "793f957fa9aaea9d6b46fe67b20c8b40308cd0d07e44227b520b1a68906b2964",
+        "status": "rejected",
+        "reason": "wrong_sender"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "same2",
+        "name": "S",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "bound",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "max_supply": "2",
+        "minted": "0",
+        "token_standard": "zts1gavxkgvst9ht2faqzyw07s",
+        "slot_count": "2",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "11",
+        "deploy_block_hash": "3e831ee018633bdba397e57093ab474d8cbfe64b346812a5becea6b58308f307",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "slug": "ok",
+        "name": "O",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "bound",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "max_supply": "2",
+        "minted": "0",
+        "token_standard": "zts1ln3zs8tdumv8gqyl9udu6l",
+        "slot_count": "2",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "12",
+        "deploy_block_hash": "65b212fd7f48ecdc85f0d0851ebeb6e01e5da4832379de4a67f3776e0cd7bc2f",
+        "updated_height": null,
+        "updated_block_hash": null
+      },
+      {
+        "slug": "owned",
+        "name": "M",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "bound",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "max_supply": "2",
+        "minted": "0",
+        "token_standard": "zts1fapczu59hgfx733kgwv83f",
+        "slot_count": "2",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "20",
+        "deploy_block_hash": "0672d283e6199ae045dd40e436252f4f15bb874a2648ae14ffe684d7cce553a0",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [],
+    "holdings": [
+      {
+        "collection": "ok",
+        "slot_id": "1",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "f6509c89f5a4a7d4495663d63b0a909c720116667635511ea736466551dde671"
+      },
+      {
+        "collection": "ok",
+        "slot_id": "2",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "f6509c89f5a4a7d4495663d63b0a909c720116667635511ea736466551dde671"
+      },
+      {
+        "collection": "owned",
+        "slot_id": "1",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "91fbb1685976c21292a7fc12fcb9076c7d20f79d9092dd0131277300cf2d64a0"
+      },
+      {
+        "collection": "owned",
+        "slot_id": "2",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "91fbb1685976c21292a7fc12fcb9076c7d20f79d9092dd0131277300cf2d64a0"
+      },
+      {
+        "collection": "same2",
+        "slot_id": "1",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "10",
+        "acquired_block_hash": "23e5ac23e45e4d91dfd97076f478b504dac51dd791940c82f8e4c918b3f3d155"
+      },
+      {
+        "collection": "same2",
+        "slot_id": "2",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "10",
+        "acquired_block_hash": "23e5ac23e45e4d91dfd97076f478b504dac51dd791940c82f8e4c918b3f3d155"
+      }
+    ]
+  }
+}

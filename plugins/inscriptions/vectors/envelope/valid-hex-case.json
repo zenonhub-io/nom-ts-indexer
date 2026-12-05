@@ -1,0 +1,7 @@
+{
+  "name": "upper-case hex digits in a surrogate pair",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsIm5hbWUiOiJcdUQ4M0RcdURFMDAifQ==",
+  "expect": {
+    "envelope": true
+  }
+}

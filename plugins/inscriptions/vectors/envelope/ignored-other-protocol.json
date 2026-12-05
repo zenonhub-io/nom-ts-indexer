@@ -1,0 +1,8 @@
+{
+  "name": "another protocol id",
+  "data_base64": "eyJwIjoienJjLXBrIn0=",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

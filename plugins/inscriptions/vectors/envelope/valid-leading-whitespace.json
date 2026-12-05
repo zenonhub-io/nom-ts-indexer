@@ -1,0 +1,7 @@
+{
+  "name": "leading JSON whitespace is allowed",
+  "data_base64": "IAkNCnsicCI6InpyYy0zMjEiLCJvcCI6ImNvbGxlY3Rpb24ifQ==",
+  "expect": {
+    "envelope": true
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "the sender of the first block of its chain is exempt in the same momentum",
+  "chain_id": 69,
+  "accounts": [],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "eff8680eee140d4730457bdb495607a72ff0726904bdc9296cae1f1f0f27dc36",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zenats\",\"name\":\"ZeNats\",\"type\":\"public\",\"max\":\"100\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg\"}"
+        },
+        {
+          "hash": "e5e98c148b2731fac4619823b6bd08cff822f3c44c38918a1dc4865434779935",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"inscribe\",\"collection\":\"zenats\",\"name\":\"ZeNats #1\",\"updater\":\"z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg\"}"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "eff8680eee140d4730457bdb495607a72ff0726904bdc9296cae1f1f0f27dc36",
+        "status": "accepted"
+      },
+      {
+        "hash": "e5e98c148b2731fac4619823b6bd08cff822f3c44c38918a1dc4865434779935",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zenats",
+        "name": "ZeNats",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "public",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+        "max_supply": "100",
+        "minted": "1",
+        "token_standard": null,
+        "slot_count": "0",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "10",
+        "deploy_block_hash": "eff8680eee140d4730457bdb495607a72ff0726904bdc9296cae1f1f0f27dc36",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [
+      {
+        "inscription_id": "zenats-1",
+        "collection": "zenats",
+        "number": "1",
+        "name": "ZeNats #1",
+        "image": null,
+        "enc": null,
+        "payload": null,
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqcty5tl0zg",
+        "version": "0",
+        "frozen": false,
+        "ext": null,
+        "inscribe_height": "10",
+        "inscribe_block_hash": "e5e98c148b2731fac4619823b6bd08cff822f3c44c38918a1dc4865434779935",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "holdings": []
+  }
+}

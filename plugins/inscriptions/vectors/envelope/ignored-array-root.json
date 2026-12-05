@@ -1,0 +1,8 @@
+{
+  "name": "array root does not start like an object",
+  "data_base64": "W3sicCI6InpyYy0zMjEifV0=",
+  "expect": {
+    "envelope": false,
+    "class": "not_zrc321"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "a CESU-8 surrogate pair",
+  "data_base64": "eyJwIjoienJjLTMyMSIsIm9wIjoiY29sbGVjdGlvbiIsIm5hbWUiOiLtoL3tuIAifQ==",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

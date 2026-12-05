@@ -1,0 +1,180 @@
+{
+  "name": "the registering block moves slots too, after the replay of earlier blocks",
+  "chain_id": 69,
+  "accounts": [
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqctr4jglrd",
+      "first_block_height": 1
+    },
+    {
+      "address": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "first_block_height": 1
+    }
+  ],
+  "tokens": [
+    {
+      "token_standard": "zts1s7v3melpsmhkg4g0x52zkk",
+      "issue_hash": "18ea8f390122aec341d8e8875da969aed40bf8d582d7424bc1a2d92ae2bce493",
+      "receive_hash": "0e0b5d0e71b7fa95aa86b09d0152955bb8ee6e73022cf0f7972e760556044ee2",
+      "supply_hash": "04014c9bc25e118872c4c6f53f42ee5b89808bdfbf507aef3ed417c8df14b2ae",
+      "issuer": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+      "decimals": 0,
+      "is_mintable": false,
+      "total_supply": "10",
+      "issued_at_height": 2
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "e2d304d5e66ef8672187c08fb85cfcb8d56e1d2617dfcef7ef0f18172eba1c3a",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "token": "zts1s7v3melpsmhkg4g0x52zkk",
+          "amount": "2"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "blocks": [
+        {
+          "hash": "e584480366456a288cb102b6e3687504f83aeeb3aea96fb3110645c346cdd26d",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "token": "zts1s7v3melpsmhkg4g0x52zkk",
+          "amount": "3",
+          "data_utf8": "{\"p\":\"zrc-321\",\"op\":\"collection\",\"slug\":\"zbound\",\"name\":\"Bound\",\"type\":\"bound\",\"token_standard\":\"zts1s7v3melpsmhkg4g0x52zkk\"}"
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "blocks": [
+        {
+          "hash": "00b268ddb6749d05b05c03f364197aa5babdc760c6e7dbc73909aaf9aa897719",
+          "type": 2,
+          "from": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+          "to": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+          "token": "zts1s7v3melpsmhkg4g0x52zkk",
+          "amount": "1"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "ops": [
+      {
+        "hash": "e584480366456a288cb102b6e3687504f83aeeb3aea96fb3110645c346cdd26d",
+        "status": "accepted"
+      }
+    ],
+    "collections": [
+      {
+        "slug": "zbound",
+        "name": "Bound",
+        "description": null,
+        "image": null,
+        "url": null,
+        "type": "bound",
+        "creator": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "updater": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "max_supply": "10",
+        "minted": "0",
+        "token_standard": "zts1s7v3melpsmhkg4g0x52zkk",
+        "slot_count": "10",
+        "frozen": false,
+        "ext": null,
+        "deploy_height": "11",
+        "deploy_block_hash": "e584480366456a288cb102b6e3687504f83aeeb3aea96fb3110645c346cdd26d",
+        "updated_height": null,
+        "updated_block_hash": null
+      }
+    ],
+    "inscriptions": [],
+    "holdings": [
+      {
+        "collection": "zbound",
+        "slot_id": "1",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "acquired_height": "10",
+        "acquired_block_hash": "e2d304d5e66ef8672187c08fb85cfcb8d56e1d2617dfcef7ef0f18172eba1c3a"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "2",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "acquired_height": "10",
+        "acquired_block_hash": "e2d304d5e66ef8672187c08fb85cfcb8d56e1d2617dfcef7ef0f18172eba1c3a"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "3",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmrpr03rcc",
+        "acquired_height": "12",
+        "acquired_block_hash": "00b268ddb6749d05b05c03f364197aa5babdc760c6e7dbc73909aaf9aa897719"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "4",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "acquired_height": "11",
+        "acquired_block_hash": "e584480366456a288cb102b6e3687504f83aeeb3aea96fb3110645c346cdd26d"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "5",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqmmzghpyg9",
+        "acquired_height": "11",
+        "acquired_block_hash": "e584480366456a288cb102b6e3687504f83aeeb3aea96fb3110645c346cdd26d"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "6",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "04014c9bc25e118872c4c6f53f42ee5b89808bdfbf507aef3ed417c8df14b2ae"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "7",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "04014c9bc25e118872c4c6f53f42ee5b89808bdfbf507aef3ed417c8df14b2ae"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "8",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "04014c9bc25e118872c4c6f53f42ee5b89808bdfbf507aef3ed417c8df14b2ae"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "9",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "04014c9bc25e118872c4c6f53f42ee5b89808bdfbf507aef3ed417c8df14b2ae"
+      },
+      {
+        "collection": "zbound",
+        "slot_id": "10",
+        "owner": "z1qqqqqqqqqqqqqqqqqqqqqqqqqqqqqun9y7r97r",
+        "acquired_height": "2",
+        "acquired_block_hash": "04014c9bc25e118872c4c6f53f42ee5b89808bdfbf507aef3ed417c8df14b2ae"
+      }
+    ]
+  }
+}

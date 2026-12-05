@@ -1,0 +1,10 @@
+{
+  "name": "@zenon/inscriptions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/plugins/inscriptions/src/index.js",
+  "scripts": {
+    "build": "tsc"
+  }
+}

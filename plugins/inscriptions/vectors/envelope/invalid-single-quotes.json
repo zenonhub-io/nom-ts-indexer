@@ -1,0 +1,8 @@
+{
+  "name": "single-quoted strings",
+  "data_base64": "eydwJzonenJjLTMyMSd9",
+  "expect": {
+    "envelope": false,
+    "class": "invalid_json"
+  }
+}

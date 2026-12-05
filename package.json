@@ -20,6 +20,8 @@
     "db:migrate:make": "tsx node_modules/.bin/knex migrate:make --knexfile src/database/knexfile.ts --name",
     "db:fresh": "tsx src/database/scripts/db-fresh.ts",
     "db:seed": "node dist/database/seeders/index.js",
+    "inscriptions:send-op": "tsx plugins/inscriptions/scripts/send-op.ts",
+    "inscriptions:reset": "tsx plugins/inscriptions/scripts/reset.ts",
     "db:sync-plugins": "tsx src/database/scripts/sync-plugin-migrations.ts",
     "db:backfill-accepted-at": "tsx src/database/scripts/backfill-accepted-at.ts",
     "db:backfill-genesis": "tsx src/database/scripts/backfill-genesis.ts",
