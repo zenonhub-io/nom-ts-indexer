@@ -1,0 +1,31 @@
+{
+  "name": "a 78-byte v1 envelope is a message",
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "d8118e88a97a8db81cfc9724c95c4f056aa48768f72aef8defcdb6591b4654bd",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwFjLcBUJYv+rWjkk/5iXFaoPQfGKxz/IBjG3ecv1of2Ugs9h8Lei4TaT8MpVOKeTzn80DHbNx9iWGrdq3+RZRQf9OaEuLyzUrji"
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "messages": [
+      {
+        "hash": "d8118e88a97a8db81cfc9724c95c4f056aa48768f72aef8defcdb6591b4654bd",
+        "momentumHeight": 10,
+        "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+        "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+        "version": 1,
+        "dataLength": 78
+      }
+    ]
+  }
+}

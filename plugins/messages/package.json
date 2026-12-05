@@ -1,0 +1,10 @@
+{
+  "name": "@zenon/messages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/plugins/messages/src/index.js",
+  "scripts": {
+    "build": "tsc"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "a message to oneself is a message",
+  "momentums": [
+    {
+      "height": 10,
+      "blocks": [
+        {
+          "hash": "4ad83af7b7acba8e2374bcd4ff1c0396dd3259c052078f0f9c2650bd2a90a027",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwFGf0Y2U4l/mtll72t6pZvQb/cUhuGPr07kfbQyvQ5NLlrpQHAvC8ajgKtnUUOtp4DuYocI9fa2c3mw3u02UVDjBf5H7BbcFvU="
+        }
+      ]
+    }
+  ],
+  "expect": {
+    "messages": [
+      {
+        "hash": "4ad83af7b7acba8e2374bcd4ff1c0396dd3259c052078f0f9c2650bd2a90a027",
+        "momentumHeight": 10,
+        "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+        "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+        "version": 1,
+        "dataLength": 77
+      }
+    ]
+  }
+}

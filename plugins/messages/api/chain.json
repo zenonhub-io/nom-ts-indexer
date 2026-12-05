@@ -1,0 +1,168 @@
+{
+  "name": "ZRC-2 API fixture chain",
+  "indexed_height": 20,
+  "accounts": [
+    {
+      "address": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+      "public_key": "7697310ff8e233789f3974bb3214e9b7072249dcb7c4f27d4e0042ee800f4100"
+    },
+    {
+      "address": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+      "public_key": "ee8642fa32563720907f0d2d308e42e9904f7a5d12cd14e17ebf061d9366d9d4"
+    },
+    {
+      "address": "z1qpp4f3aeajnzjveq3pxxgqel8fdpw5m0hmm4c4",
+      "public_key": "1c6f01a0d83f92514f62ccdf25bf405ab3cb5c61110bf9d5923df088fc0ab4d2"
+    },
+    {
+      "address": "z1qqgv42x9t3flng6ahuh39lm56ynnvd47ck63qh",
+      "public_key": null
+    }
+  ],
+  "momentums": [
+    {
+      "height": 10,
+      "timestamp": 1767225700,
+      "blocks": [
+        {
+          "hash": "404ea83e4357fd6913184ac7a5ca124165f9fb338df5faed15f2e55829dac1b9",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGEFmh1TDtAgGTgU5aFsYo5HvXIPWSuCT/8IUEvs4jxACN0FfoYQEBdMItDjhMsUcWhimmWX2F2ZwGt0ZXJpKHXc3nr221S1xqy0MB/f/bYy2eIT61wPum2/L5CgkXGboCH4bsFN4qrvg=="
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "timestamp": 1767225710,
+      "blocks": [
+        {
+          "hash": "7d71501567a3d2f0a5805e17a43cbbdd2e3f1520860389bea1feaeca754050b9",
+          "type": 2,
+          "from": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGSUQWRwGAHtdqPpnRr1JvTSTr5q/2xOI4/8T4lSFdihbGWE29DjJaFO+FBLqk4LAdBie4I30W+aHpkdgEvwLP1ryoBYbcFVpFTOjU0gclZbDfuX/aY6bcsePTWB32UqaQxu850RyRp6g=="
+        }
+      ]
+    },
+    {
+      "height": 12,
+      "timestamp": 1767225720,
+      "blocks": [
+        {
+          "hash": "34073aadaa7098a9f7aa80d0a3f465d568ee09c7d303ff0575a780cd66515924",
+          "type": 2,
+          "from": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwHufkXv3rb3YZ2nASAZGbZYJ8AYfLlat8JwPNlXKiU2Q4iys+kv9GAnTu2eD3M1tNHkSbkYwIqLubWEXlIKHrarz3nhF8tfq8qEfVP1uoTY45K/XLOz5hq6OVBFDfNuYCL+SgmvK4sGcw=="
+        },
+        {
+          "hash": "cf16f691eca78431e414fc64900f92b9d215337358545523a96fdfd6ea15a626",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwFGTM05t+KA8LfJ8cPzmD9k5LjUHcev9hDImCohX4qkg8lmXyoFNIWwAwskM9YAqfKCmu1RXBYMrV6kuMyQLWnvo/m7dCsCTzsghOMO0dLNunRTKRTuHQO1vKX4x4fOCLgwveal7+nnFg=="
+        }
+      ]
+    },
+    {
+      "height": 13,
+      "timestamp": 1767225730,
+      "blocks": [
+        {
+          "hash": "9201916fe25eccf519e5a1aac52e6cb94d909a43b6f2f1eab3d9714f95d281c1",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwHU0PLJSnnEXJkJ9+PlvJ6LD/LRluVirxnzGRaIBE2PEXxp3mWnBVY/hEKDwrptAn4fgAVfKW/BIJEFzZYV7NRoCGa3IZjYFs1TMIlee1RVDPjwsYlkjFHlv83QpBfSFMkynXOk/iHidg=="
+        }
+      ]
+    },
+    {
+      "height": 14,
+      "timestamp": 1767225740,
+      "blocks": [
+        {
+          "hash": "3a4710c61396a90806f5c0b38375d4022e8e60b59b50a7db7cae36091ce9f668",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwHsEBeTCyObPLDfMyg1YQMGRtqpUdbGnswLBoI9s0Dm0YgT9EI58FTKUXKiwD8IRFDLrKZQdLk7EjjguvNjtviEVHVmG73ywArJB6sgtF0/T1wqEWN5Sjpr0lF7+9zemoiastgC+rU9ww=="
+        }
+      ]
+    },
+    {
+      "height": 15,
+      "timestamp": 1767225750,
+      "blocks": [
+        {
+          "hash": "3a4bdb9af1702c1109ce8fd32b48769c3894b38906e152e78dd1e7440ad65552",
+          "type": 2,
+          "from": "z1qpp4f3aeajnzjveq3pxxgqel8fdpw5m0hmm4c4",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwHvMOPSKG8DdUOmKXxh1hJLmi7a7QPGYC2jv7qgp7+EZWDPFOqWyJAfKQ1aNYPJ5xAxRDon72JtSmfoEzZhDiosBmDVLj4JKshVymCOHvlzPIMJ0Xt7ERvNCO1ezJ2D+mfLq1Gj5kLc9Q=="
+        }
+      ]
+    },
+    {
+      "height": 16,
+      "timestamp": 1767225760,
+      "blocks": [
+        {
+          "hash": "608d24290d327fc316c14d5023535cb60a0795dcc36ca75fea489b47ef8fadad",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qqgv42x9t3flng6ahuh39lm56ynnvd47ck63qh",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwHiCCLyuXlJE8FOBLk3KELG0trZZQqkp+ZA8jbbhsER5dupeZzHOKCoJMrrKAi02GUnafmcVKeIsa+BX+BoinPyW0jkp8wI2WvDc+pwTiNB4yQkNSPR/FMeDnhH+2Ntxrq6zgWBW5SAOw=="
+        }
+      ]
+    },
+    {
+      "height": 17,
+      "timestamp": 1767225770,
+      "blocks": [
+        {
+          "hash": "e23dca5a1a7d6dd62b8675c74cf82de6deb6c1144081ede3683b38733647d410",
+          "type": 2,
+          "from": "z1qzu7lpzeav0qv0jsxd85vf8k9vnpc0vgf4493y",
+          "to": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "token": "zts1znnxxxxxxxxxxxxx9z4ulx",
+          "amount": "0",
+          "data_base64": "/3ptcwGhsFhWpeTZM0dfHPd9+N13cvVOJ5KW0IRqiaKD8Li12FKGKLqcED29pWaUozHTQUd78dUty9jRxzsu1UaSPGKTyt7Q1OQFcO149tCasPP/EpYuGLwpSi6fwa2MImnOkKREcNYPyd64Eg=="
+        }
+      ]
+    },
+    {
+      "height": 18,
+      "timestamp": 1767225780,
+      "blocks": [
+        {
+          "hash": "03a948e9467dea45ba4606a4999688421d0e3164fa26bd8374fa21d741f27de7",
+          "type": 2,
+          "from": "z1qrrj2jrdy7w9q43760ur9c23a0lz5sa5mhc6tw",
+          "to": "z1qpp4f3aeajnzjveq3pxxgqel8fdpw5m0hmm4c4",
+          "token": "zts1qsrxxxxxxxxxxxxxmrhjll",
+          "amount": "0",
+          "data_base64": "/3ptcwFhWye9bsomUMMovebHUkziUUDk4LzVMa4xD9oC5sQKLrRHRUtgVIp07zYwBz0oFhsF+Nk3uj0teykLQXcsCod9Pv3Z24O54yqnQYrzrrwXB9Gw5Q1Igq+aLtw5FMtXoR9iIxcw6bOvLQ=="
+        }
+      ]
+    }
+  ]
+}

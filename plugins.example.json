@@ -4,6 +4,10 @@
       "package": "@zenon/example-plugin",
       "enabled": false,
       "config": {}
+    },
+    {
+      "package": "./plugins/messages",
+      "enabled": true
     }
   ]
 }
