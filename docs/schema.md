@@ -21,6 +21,7 @@ Every table lives in schema `indexer` (`INDEXER_SCHEMA` in `src/database/schema.
 | `00000013_create_timelocks` | `nom_htlcs`, `nom_ptlcs` |
 | `00000014_create_sporks_and_swap_entries` | `nom_sporks`, `nom_swap_entries` |
 | `00000015_create_indexer_state` | `indexer_state`, `indexer_plugin_state` |
+| `00000016_create_account_blocks_account_id_height_desc_listed_index` | an index on `nom_account_blocks`: `(account_id, height DESC)` for block types 1, 2 and 4 |
 
 `nom_account_blocks` references `nom_tokens`, and the mint, burn and reward tables reference `nom_account_blocks`, so the token tables are created in two migrations.
 
