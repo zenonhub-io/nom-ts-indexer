@@ -138,7 +138,7 @@ export async function insertAccountBlock(
 
   let pairedBlock: LinkedBlock | null = null;
   if (pairedHash) {
-    pairedBlock = await linkPairedAccountBlock(tx, block.id, pairedHash);
+    pairedBlock = await linkPairedAccountBlock(tx, block, pairedHash);
   }
 
   // Lists find failed calls by a flag on the send, so the send carries the

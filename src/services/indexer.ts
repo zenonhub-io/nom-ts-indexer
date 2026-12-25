@@ -445,8 +445,9 @@ class IndexerService {
   /**
    * Fetch account blocks for every momentum in the batch in parallel, capped
    * at RPC_FETCH_CONCURRENCY total in-flight requests so genesis doesn't
-   * hammer the RPC node. Returns a Map keyed by momentum hash. Throws if any
-   * block is missing, so its momentum is never committed without it.
+   * hammer the RPC node. Returns a Map keyed by momentum hash that also holds
+   * the descendant sends the momentum confirms without listing them. Throws
+   * if any block is missing, so its momentum is never committed without it.
    */
   private async fetchAccountBlocksForBatch(
     momentums: Momentum[],
@@ -468,10 +469,43 @@ class IndexerService {
       return { momentumHash: t.momentumHash, block };
     });
 
+    // A momentum confirms a contract receive's descendant sends together
+    // with the receive, whether or not its content lists them. The nested
+    // copies lack the token and confirmation details, so each unlisted one
+    // is fetched by hash.
+    const listed = new Set(fetched.map((f) => f.block.hash.toString()));
+    const unlisted: Array<{ parentHash: string; hash: any }> = [];
+    for (const f of fetched) {
+      for (const d of f.block.descendantBlocks ?? []) {
+        const hash = d.hash.toString();
+        if (listed.has(hash)) continue;
+        listed.add(hash);
+        unlisted.push({ parentHash: f.block.hash.toString(), hash: d.hash });
+      }
+    }
+
+    const descendants = await mapWithConcurrency(unlisted, RPC_FETCH_CONCURRENCY, async (u) => {
+      const block = await zenonClient.getAccountBlockByHash(u.hash);
+      if (!block) {
+        throw new Error(`Descendant block ${u.hash} of ${u.parentHash} not found`);
+      }
+      return { parentHash: u.parentHash, block };
+    });
+    const descendantsOf = new Map<string, AccountBlock[]>();
+    for (const d of descendants) {
+      const list = descendantsOf.get(d.parentHash) ?? [];
+      list.push(d.block);
+      descendantsOf.set(d.parentHash, list);
+    }
+
+    // Unlisted descendants go just before their parent, where momentum
+    // content lists descendants, so the parent's insert links them.
     const out = new Map<string, AccountBlock[]>();
     for (const m of momentums) out.set(m.hash.toString(), []);
     for (const f of fetched) {
-      out.get(f.momentumHash)!.push(f.block);
+      const list = out.get(f.momentumHash)!;
+      list.push(...(descendantsOf.get(f.block.hash.toString()) ?? []));
+      list.push(f.block);
     }
     return out;
   }

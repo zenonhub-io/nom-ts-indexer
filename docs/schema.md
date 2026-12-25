@@ -57,7 +57,7 @@ Within a group, columns keep the order of the create migration. Indexes follow t
 | `block_type` | `1` genesis receive, `2` user send, `3` user receive, `4` contract send, `5` contract receive |
 | `momentum_id` | The momentum that confirmed the block |
 | `momentum_acknowledged_id` | The momentum the block acknowledged. Handlers read it as the contract's frontier |
-| `paired_account_block_id` | Links a send and its receive, in both directions. Set when the second of the two is indexed |
+| `paired_account_block_id` | Links a send and its receive, in both directions. Set when the second of the two is indexed. A receive always names its send. A send names only the receive by its `to_account_id`: before momentum 10,109,240 another account could also receive a send, and that receive names the send without the send naming it |
 | `parent_id` | Set on the sends a contract receive produced (its descendants) |
 | `contract_method_id` | Set on a send whose first 4 data bytes match a method of the receiving contract |
 | `call_status` | Contract receives only: `1` the call succeeded, `2` it failed and the chain rolled it back |

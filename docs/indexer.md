@@ -88,6 +88,7 @@ Key points:
 - **Up to the frontier**: historical sync and the real-time worker both index up to and including the frontier momentum.
 - **Webhooks and plugins fire after commit** — failures never roll back indexer state.
 - **Missing blocks fail the batch.** If the node returns no block for a hash in a momentum's content, the momentum is not committed.
+- **Unlisted descendants.** A momentum confirms a contract receive's descendant sends with the receive, but its content does not always list them. The indexer fetches each unlisted descendant by hash and inserts it just before its parent, as listed descendants are. A descendant it cannot fetch fails the batch too.
 
 ### `processOneMomentum`
 

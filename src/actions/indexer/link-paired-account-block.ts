@@ -1,12 +1,22 @@
+import { BlockTypeEnum } from 'znn-typescript-sdk';
 import type { LinkedBlock } from './insert-account-block.js';
 
+const RECEIVE_TYPES: number[] = [
+  BlockTypeEnum.GenesisReceive,
+  BlockTypeEnum.UserReceive,
+  BlockTypeEnum.ContractReceive,
+];
+
 /**
- * Link two paired account blocks (send ↔ receive) bidirectionally.
+ * Link a send and its receive. The receive always names its send. The send
+ * names the receive only when the receive's account is the send's
+ * `toAddress`: before momentum 10,109,240 the node accepted a receive by any
+ * account, so one send can have two receives and only one is the addressee's.
  * Returns the paired block as a LinkedBlock, or null if not found in the DB.
  */
 export async function linkPairedAccountBlock(
   tx: any,
-  blockId: number,
+  block: Pick<LinkedBlock, 'id' | 'accountId' | 'toAccountId' | 'blockType'>,
   pairedHash: string,
 ): Promise<LinkedBlock | null> {
   const paired = await tx('nom_account_blocks')
@@ -17,6 +27,7 @@ export async function linkPairedAccountBlock(
       'account_id',
       'to_account_id',
       'token_id',
+      'block_type',
       'amount',
       'hash',
       'created_at',
@@ -26,19 +37,7 @@ export async function linkPairedAccountBlock(
     .first();
   if (!paired) return null;
 
-  // Forward: this block → paired block
-  await tx('nom_account_blocks')
-    .where({ id: blockId, paired_account_block_id: null })
-    .update({ paired_account_block_id: paired.id });
-
-  // Reverse: paired block → this block
-  if (!paired.paired_account_block_id) {
-    await tx('nom_account_blocks')
-      .where({ id: paired.id })
-      .update({ paired_account_block_id: blockId });
-  }
-
-  return {
+  const pairedBlock: LinkedBlock = {
     id: paired.id,
     accountId: paired.account_id,
     toAccountId: paired.to_account_id,
@@ -50,4 +49,20 @@ export async function linkPairedAccountBlock(
     contractMethodId: paired.contract_method_id,
     momentumId: paired.momentum_id,
   };
+
+  const [send, receive] = RECEIVE_TYPES.includes(block.blockType)
+    ? [pairedBlock, block]
+    : [block, pairedBlock];
+
+  await tx('nom_account_blocks')
+    .where({ id: receive.id, paired_account_block_id: null })
+    .update({ paired_account_block_id: send.id });
+
+  if (receive.accountId === send.toAccountId) {
+    await tx('nom_account_blocks')
+      .where({ id: send.id, paired_account_block_id: null })
+      .update({ paired_account_block_id: receive.id });
+  }
+
+  return pairedBlock;
 }

@@ -477,6 +477,64 @@ describe('missing account blocks', () => {
   });
 });
 
+describe('descendant blocks', () => {
+  const blocks: Record<string, any> = {
+    receive: {
+      hash: 'receive',
+      address: 'z1contract',
+      toAddress: 'z1contract',
+      blockType: 5,
+      descendantBlocks: [{ hash: 'payout' }, { hash: 'listed' }],
+    },
+    listed: { hash: 'listed', address: 'z1contract', toAddress: 'z1a', blockType: 4 },
+    payout: { hash: 'payout', address: 'z1contract', toAddress: 'z1b', blockType: 4 },
+  };
+
+  function insertedHashes(): string[] {
+    return insertAccountBlock.mock.calls.map((call) => call[1].hash);
+  }
+
+  beforeEach(() => {
+    zenonClient.getAccountBlockByHash.mockImplementation(async (hash: string) => blocks[hash]);
+  });
+
+  it('indexes a descendant the momentum confirms without listing it, before its parent', async () => {
+    zenonClient.getMomentumsByHeight.mockResolvedValue({
+      list: [momentum(11, [{ hash: 'listed' }, { hash: 'receive' }])],
+    });
+
+    await (indexerService as any).processBatch(11, 1, 11);
+
+    expect(insertedHashes()).toEqual(['listed', 'payout', 'receive']);
+    expect(zenonClient.getAccountBlockByHash).toHaveBeenCalledWith('payout');
+  });
+
+  it('indexes each listed descendant once', async () => {
+    zenonClient.getMomentumsByHeight.mockResolvedValue({
+      list: [momentum(11, [{ hash: 'payout' }, { hash: 'listed' }, { hash: 'receive' }])],
+    });
+
+    await (indexerService as any).processBatch(11, 1, 11);
+
+    expect(insertedHashes()).toEqual(['payout', 'listed', 'receive']);
+    expect(zenonClient.getAccountBlockByHash).toHaveBeenCalledTimes(3);
+  });
+
+  it('does not commit a momentum whose unlisted descendant cannot be fetched', async () => {
+    zenonClient.getMomentumsByHeight.mockResolvedValue({
+      list: [momentum(11, [{ hash: 'listed' }, { hash: 'receive' }])],
+    });
+    zenonClient.getAccountBlockByHash.mockImplementation(async (hash: string) =>
+      hash === 'payout' ? null : blocks[hash],
+    );
+
+    await expect((indexerService as any).processBatch(11, 1, 11)).rejects.toThrow(
+      /Descendant block payout of receive not found/,
+    );
+    expect(mockDb.transaction).not.toHaveBeenCalled();
+  });
+});
+
 describe('plugin dispatch order', () => {
   it('dispatches the momentum together with its account-block events', async () => {
     zenonClient.getMomentumsByHeight.mockResolvedValue({
